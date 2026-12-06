@@ -60,11 +60,11 @@ I sealed the sides of the divider with some extra Velcro. Now even small objects
 
 It feels rugged and is extremely well made, with Fidlock magnetic buckles on the top. Outside there's a stretch side pocket, and the front MOLLE pouches can be added, swapped or removed to suit the trip.
 
-**Airline sizing:** at 45 cm tall, the Pilot 18 is larger than the 40 × 30 × 15 cm personal item that most European airlines allow next to a cabin bag. It works best as your **main cabin bag**, or as the second bag in business class. Check your airline in the [cabin baggage table](/cabin-baggage-allowance/).
+**Airline sizing:** at 45 cm tall, the Pilot 18 is strictly larger than the 40 × 30 × 15 cm personal item that most European airlines allow next to a cabin bag. In practice it still squeezes under the seat in front of me as a personal item. It is more structured than a soft canvas backpack, so it gives less — pack the top compartment lightly if you know you'll need it under the seat. In business class it simply counts as one of your two cabin bags. Check your airline in the [cabin baggage table](/cabin-baggage-allowance/).
 
 
 ## Who should buy it — and who shouldn't
 
 **Buy it** if you travel with a compact or mid-size camera and want a bag that looks smart rather than "photographer", keeps your gear protected and adapts to every trip with its modules.
 
-**Skip it** if you need a free personal item on European airlines, or if you carry a large professional kit — 18 litres is generous for a Leica Q, but not for long lenses.
+**Skip it** if you need a bag that strictly meets the 40 × 30 cm personal-item size, or if you carry a large professional kit — 18 litres is generous for a Leica Q, but not for long lenses.
