@@ -49,3 +49,24 @@ layout: default
 
   <p class="review-note">{% if page.gift %}{{ page.gift }}{% else %}I bought this product myself.{% endif %} Nobody paid for this review. If a link on this page earns a commission, it is marked and the price stays the same — see the <a href="{{ '/disclosure/' | relative_url }}">advertising disclosure</a>.</p>
 </article>
+{% if page.rating and page.product %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ page.product | jsonify }},
+  {% if page.brand %}"brand": { "@type": "Brand", "name": {{ page.brand | jsonify }} },{% endif %}
+  {% if page.photo %}"image": {{ page.photo | absolute_url | jsonify }},{% endif %}
+  "review": {
+    "@type": "Review",
+    "name": {{ page.title | jsonify }},
+    "reviewRating": { "@type": "Rating", "ratingValue": {{ page.rating }}, "bestRating": 5, "worstRating": 1 },
+    "author": { "@type": "Organization", "name": "CarryOn Cabin", "url": {{ site.url | jsonify }} },
+    "datePublished": "{{ page.last_checked | date: '%Y-%m-%d' }}",
+    "reviewBody": {{ page.verdict | jsonify }}{% if page.pros %},
+    "positiveNotes": { "@type": "ItemList", "itemListElement": [{% for p in page.pros %}{ "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ p | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}] }{% endif %}{% if page.cons %},
+    "negativeNotes": { "@type": "ItemList", "itemListElement": [{% for p in page.cons %}{ "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ p | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}] }{% endif %}
+  }
+}
+</script>
+{% endif %}

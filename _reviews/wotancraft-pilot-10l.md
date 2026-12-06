@@ -1,6 +1,7 @@
 ---
 title: "Wotancraft Pilot 10L review"
 product: "Wotancraft Pilot Travel Camera Bag 10L"
+brand: "Wotancraft"
 category: "Duffles & shoulder bags"
 published: true
 photo: /assets/photos/wotancraft-pilot-10l-front.jpg

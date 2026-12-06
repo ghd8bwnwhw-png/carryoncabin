@@ -1,6 +1,7 @@
 ---
 title: "Filson 48-Hour Tin Cloth Duffle review"
 product: "Filson 48-Hour Tin Cloth Duffle"
+brand: "Filson"
 category: "Duffles & shoulder bags"
 published: true
 last_checked: 2026-12-05

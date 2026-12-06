@@ -39,6 +39,7 @@ collections:
     permalink: /reviews/:name/
 
 # Illustration shown at the top of each answer, by category
+og_default: "/assets/photos/wing-over-alps.jpg"   # preview image when a page has none
 category_images:
   "Flying rules": "/assets/photos/aircraft-window.jpg"
   "Bags & packing": "/assets/photos/packed-carry-on.jpg"

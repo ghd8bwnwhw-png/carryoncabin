@@ -1,6 +1,7 @@
 ---
 title: "Wotancraft Pilot 18 review"
 product: "Wotancraft Pilot 18"
+brand: "Wotancraft"
 category: "Backpacks"
 published: true
 last_checked: 2026-12-06

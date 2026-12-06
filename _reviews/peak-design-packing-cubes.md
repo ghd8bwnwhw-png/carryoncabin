@@ -1,6 +1,7 @@
 ---
 title: "Peak Design packing cubes review"
 product: "Peak Design packing cubes"
+brand: "Peak Design"
 category: "Packing"
 published: false          # change to true when the review is finished
 last_checked: 2026-12-05
