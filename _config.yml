@@ -15,6 +15,7 @@ baseurl: ""
 #  GOOGLE ADSENSE  —  leave empty until AdSense gives you an ID
 #  Example: "ca-pub-1234567890123456"
 # ------------------------------------------------------------
+goatcounter: "carryoncabin"     # visitor statistics (no cookies)
 adsense_client: ""
 # Optional: the number of one "display ad unit" you create in AdSense
 # (e.g. "1234567890"). Leave empty to rely on AdSense "Auto ads" only.
