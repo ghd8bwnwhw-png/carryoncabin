@@ -5,7 +5,7 @@ description: "Privacy and cookie policy for CarryOn Cabin."
 ---
 # Privacy & cookies
 
-*Last updated: 5 December 2026*
+*Last updated: 6 December 2026*
 
 ## Summary
 
@@ -19,6 +19,10 @@ CarryOn Cabin does not ask you to create an account and does not collect your na
 - Learn more in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 Visitors from the EEA, the UK and Switzerland are asked for consent before personalised ads or non-essential cookies are used, through a consent message shown on first visit. You can change your choice at any time via the privacy link in that message.
+
+## Visitor statistics
+
+We count visits with [GoatCounter](https://www.goatcounter.com), a privacy-friendly statistics service. It uses no cookies and does not store personal data or identify individual visitors. We only see totals, such as how many people read a page, which site or search engine they came from, their country, and their browser type.
 
 ## Emails
 
