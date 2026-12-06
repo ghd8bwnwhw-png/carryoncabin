@@ -3,16 +3,36 @@ layout: default
 title: "All answers"
 permalink: /answers/
 wide: true
-description: "Every CarryOn Cabin answer, grouped by topic."
+description: "Every CarryOn Cabin answer, grouped by topic: flying rules, bags and packing, travel kit, business class and lounges."
 ---
-<h1>All answers</h1>
+<section class="util-hero answers-hero">
+  <img src="{{ '/assets/photos/packed-carry-on.jpg' | relative_url }}" alt="A carry-on bag packed for a business trip">
+  <div class="util-hero-text">
+    <span class="eyebrow">Checked against official sources</span>
+    <h1>Straight answers for smarter travel</h1>
+    <p>Pick a topic, or jump straight to the question you have in mind.</p>
+  </div>
+</section>
+
+<nav class="topic-chips" aria-label="Topics">
+  {% for t in site.topics %}
+    <a href="#{{ t.slug }}"><img src="{{ t.image | relative_url }}" alt=""><span>{{ t.name }}</span></a>
+  {% endfor %}
+</nav>
+
 {% for t in site.topics %}
 {% assign items = site.answers | where: "category", t.name | sort: "title" %}
 {% if items.size > 0 %}
-<section class="topic">
-  <h2><a href="{{ '/topics/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a> <span class="count">{{ items.size }}</span></h2>
+<section class="answer-topic" id="{{ t.slug }}">
+  <header class="answer-topic-head">
+    <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
+    <div>
+      <h2><a href="{{ '/topics/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a></h2>
+      <p>{{ t.blurb }}</p>
+    </div>
+  </header>
   <ul class="cards grid-2">
-    {% for a in items %}{% include answer-card.html a=a %}{% endfor %}
+    {% for a in items %}{% include answer-card.html a=a hidecat=true %}{% endfor %}
   </ul>
 </section>
 {% endif %}
