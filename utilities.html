@@ -1,24 +1,69 @@
 ---
 title: "Travel utilities"
 permalink: /utilities/
+wide: true
 description: "Free travel tools: cabin baggage allowance for 20 airlines with a bag-fit checker, a currency converter and a unit converter."
 ---
-<section class="hero">
-  <h1>Travel utilities</h1>
-  <p>Small tools for the questions that come up while packing and on the road.</p>
+<section class="util-hero">
+  <img src="{{ '/assets/photos/aircraft-window.jpg' | relative_url }}" alt="View from an aircraft window">
+  <div class="util-hero-text">
+    <span class="eyebrow">Free travel tools</span>
+    <h1>Pack, pay and measure — the smart way</h1>
+    <p>Three quick tools for the questions that come up while packing and on the road. No sign-up, no cookies.</p>
+  </div>
 </section>
 
-<ul class="cards tool-cards">
-  <li><a href="{{ '/cabin-baggage-allowance/' | relative_url }}">
-    <div class="q">Cabin baggage allowance by airline</div>
-    <div class="s">Size and weight limits for 20 airlines, checked monthly — and a tool to see where your bag fits.</div>
-  </a></li>
-  <li><a href="{{ '/currency-converter/' | relative_url }}">
-    <div class="q">Currency converter</div>
-    <div class="s">Central-bank reference rates, plus how to avoid bad exchange rates abroad.</div>
-  </a></li>
-  <li><a href="{{ '/unit-converter/' | relative_url }}">
-    <div class="q">Unit converter</div>
-    <div class="s">cm ⇄ inches, kg ⇄ pounds, ml ⇄ fl oz, °C ⇄ °F, km ⇄ miles.</div>
-  </a></li>
-</ul>
+<div class="util-grid">
+  <a class="util-card" href="{{ '/cabin-baggage-allowance/' | relative_url }}">
+    <div class="util-media"><img src="{{ '/assets/photos/tumi-alpha-3-front.jpg' | relative_url }}" alt="" loading="lazy"><span class="util-badge">20 airlines · checked monthly</span></div>
+    <div class="util-body">
+      <h2>Will my bag fit?</h2>
+      <p>Cabin-bag size and weight limits for 20 airlines — enter your bag and see where it flies free.</p>
+      <div class="util-glance">Enter e.g. <strong>55 × 40 × 23 cm, 8 kg</strong> and see all 20 airlines at once</div>
+      <span class="util-cta">Check your bag →</span>
+    </div>
+  </a>
+
+  <a class="util-card" href="{{ '/currency-converter/' | relative_url }}">
+    <div class="util-media util-type" aria-hidden="true"><span>CHF</span><span>€</span><span>$</span><span>¥</span><span>£</span><span class="util-badge">Central-bank rates</span></div>
+    <div class="util-body">
+      <h2>Currency converter</h2>
+      <p>Today's reference rates — the benchmark to judge any exchange desk, ATM or card offer.</p>
+      <div class="util-glance" id="fx-glance"><strong>1 CHF</strong> in euros, live</div>
+      <span class="util-cta">Convert now →</span>
+    </div>
+  </a>
+
+  <a class="util-card" href="{{ '/unit-converter/' | relative_url }}">
+    <div class="util-media"><img src="{{ '/assets/photos/toiletry-bag-liquids.jpg' | relative_url }}" alt="" loading="lazy"><span class="util-badge">ml · kg · cm · °C</span></div>
+    <div class="util-body">
+      <h2>Unit converter</h2>
+      <p>Bag sizes, liquids, weights, temperatures and distances — metric and imperial in one tap.</p>
+      <div class="util-glance"><strong>100 ml = 3.4 fl oz</strong> · 23 kg = 50.7 lb</div>
+      <span class="util-cta">Convert units →</span>
+    </div>
+  </a>
+</div>
+
+<section class="util-tips">
+  <h2>Three numbers worth knowing before you fly</h2>
+  <div class="util-tip-row">
+    <div><strong>7–8 kg</strong><span>the cabin-bag weight limit at many European, Gulf and Asian airlines</span></div>
+    <div><strong>100 ml</strong><span>per liquid container at most airports, and in all US airports</span></div>
+    <div><strong>100 Wh</strong><span>the power-bank limit without airline approval</span></div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var el = document.getElementById('fx-glance');
+  if (!el || !window.fetch) return;
+  fetch('https://api.frankfurter.dev/v2/rates?base=CHF')
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var row = Array.isArray(d) ? d.filter(function (x) { return x.quote === 'EUR'; })[0] : null;
+      if (row && row.rate) el.innerHTML = '<strong>1 CHF = ' + Number(row.rate).toFixed(4) + ' EUR</strong> · reference rate';
+    })
+    .catch(function () {});
+})();
+</script>
