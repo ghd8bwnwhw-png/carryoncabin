@@ -15,9 +15,9 @@ how_used: "My quick-access charging kit for the lounge and the plane, since Nove
 pros:
   - "Compact: a 65 W charger, cables and adapters all fit inside"
   - "Light — it adds almost nothing to a personal item"
-  - "Extremely well made, with a water-resistant YKK zip"
+  - "Extremely well made, with a water-resistant YKK zip and MOLLE straps to attach it to other bags"
 cons:
-  - "No MOLLE straps — it clips on with a hook and snap buckle, but can't be fixed to MOLLE webbing on other bags"
+  - "No internal organisation at all — not even a small mesh pocket to keep adapters apart"
   - "Very expensive for its size"
 ---
 
@@ -31,7 +31,7 @@ I got this pouch in November 2024 at Wotancraft's flagship shop in Taipei, as a 
 |---|---|
 | Size | about 7 × 5 × 11.5 cm |
 | Material | Nylon fabric, YKK water-resistant zip |
-| Attachment | Hook buckle and YKK snap-on buckle to clip onto other bags |
+| Attachment | MOLLE straps, plus a hook buckle and YKK snap-on buckle |
 | Warranty | 3 years |
 
 <p class="spec-source">Retailer data, checked 6 December 2026.</p>
@@ -40,7 +40,7 @@ I got this pouch in November 2024 at Wotancraft's flagship shop in Taipei, as a 
 
 It's my charging kit for the lounge and the plane:
 
-- a **65 W multi-adapter charger** (with plugs for different countries),
+- a **Decqle 65 W universal charger and socket adapter** (7 × 5 × 5 cm, with plugs for different countries),
 - a **couple of USB-C cables**,
 - a **couple of small USB-C to USB-A adapters** — in my experience, many airline seats, lounges and hotel rooms still only have USB-A sockets,
 - the **charging adapter for my e-reader**.
@@ -51,4 +51,4 @@ It all comes out of the bag in one grab.
 
 **Buy it** if you want a small, rugged charging pouch that lasts, and you don't mind paying for quality.
 
-**Skip it** if you want to fix the pouch onto MOLLE webbing, or if a basic zip pouch at a fraction of the price is enough for you.
+**Skip it** if you like every cable and adapter in its own little pocket — inside it's one open space — or if a basic zip pouch at a fraction of the price is enough for you.
