@@ -47,5 +47,5 @@ layout: default
     {{ content }}
   </div>
 
-  <p class="review-note">I bought this product myself. Nobody paid for this review. If a link on this page earns a commission, it is marked and the price stays the same — see the <a href="{{ '/disclosure/' | relative_url }}">advertising disclosure</a>.</p>
+  <p class="review-note">{% if page.gift %}{{ page.gift }}{% else %}I bought this product myself.{% endif %} Nobody paid for this review. If a link on this page earns a commission, it is marked and the price stays the same — see the <a href="{{ '/disclosure/' | relative_url }}">advertising disclosure</a>.</p>
 </article>
