@@ -26,7 +26,7 @@ I've carried my Journeyman since 2020. It's a Made-in-USA model from January 202
 
 It hugs the back without looking bulky or tactical, and the moleskin-lined straps and padded back panel broke in naturally — it carries weight surprisingly well. The padded sleeve takes a 15-inch laptop, according to Filson; in my experience a 14-inch or 16-inch MacBook Pro also slides in comfortably.
 
-Because the soft canvas body has no rigid frame, it squeezes under the seat in front of me on full-service airlines, regional jets included. **One exception:** ultra-low-cost airlines such as Ryanair and Wizz Air limit the free under-seat item to 40 × 30 × 20 cm, and at about 44.5 cm tall the Journeyman is over that — check the [cabin baggage table](/cabin-baggage-allowance/) first.
+Because the soft canvas body has no rigid frame, it squeezes under the seat in front of me, on regional jets too — if necessary it can even be rolled up. **Strictly speaking, though,** at about 44.5 cm tall it is larger than the personal item most airlines list next to a cabin bag — 40 × 30 × 15 cm on most European full-service carriers, 40 × 30 × 20 cm on Ryanair and Wizz Air, where it can't be your free item. In business class it simply counts as one of your two cabin bags; in economy, check the [cabin baggage table](/cabin-baggage-allowance/) first.
 
 Two weak points bothered me enough to fix them. I had a professional repair shop add a **pass-through strap** on the back, so it now rides on my roller's handle, and **two extra snaps** on the big front pocket, which originally closes with a single snap in the middle. If you buy one for flying, that small upgrade is worth it.
 
@@ -38,4 +38,4 @@ One care note: the Tin Cloth is oil-finished. Right after re-waxing, on a warm f
 
 **Buy it** if you want one bag for the office, the plane and a weekend walk, built to last and to be repaired — especially if you can find an older Made-in-USA model.
 
-**Skip it** if you want built-in tech organisation, bottle pockets, or a bag that's a free personal item on Ryanair or Wizz Air.
+**Skip it** if you want built-in tech organisation, bottle pockets, or a bag that strictly meets the 40 × 30 cm personal-item size.
