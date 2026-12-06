@@ -297,3 +297,45 @@ input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accen
 .photo-pair.landscape img { aspect-ratio: 4/3; }
 .spec-source { font: 13px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--muted); margin-top: -8px; } .body table td:first-child { font-weight: 600; white-space: nowrap; padding-right: 16px; }
 .photo-pair { clear: both; } .small-fig figcaption { font: 13px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--muted); margin-top: 6px; }
+
+/* ===== Utilities page redesign ===== */
+.util-hero { position: relative; border-radius: 18px; overflow: hidden; min-height: 320px; display: flex; align-items: flex-end; margin: 4px 0 28px; }
+.util-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+.util-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,25,40,.82) 0%, rgba(15,25,40,.5) 55%, rgba(15,25,40,.1) 100%); }
+.util-hero-text { position: relative; z-index: 2; padding: 40px 44px; max-width: 620px; color: #fff; }
+.util-hero h1 { color: #fff; font-size: 40px; line-height: 1.12; margin: 6px 0 10px; }
+.util-hero p { color: rgba(255,255,255,.88); font-size: 17px; margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.5; }
+.eyebrow { font: 600 12px/1 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #9fe3d3; }
+.util-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.util-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.util-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(20,30,50,.12); }
+.util-media { position: relative; aspect-ratio: 4/3; background: #12302b; overflow: hidden; }
+.util-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.util-card:hover .util-media img { transform: scale(1.04); }
+.util-badge { position: absolute; left: 12px; bottom: 12px; background: rgba(15,25,40,.78); color: #fff; font: 600 12px/1 -apple-system, BlinkMacSystemFont, sans-serif; padding: 7px 10px; border-radius: 999px; }
+.util-type { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; justify-items: center; padding: 18px 18px 46px; background: linear-gradient(135deg, #12302b 0%, #1d4a42 100%); }
+.util-type span:not(.util-badge) { font: 700 34px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: rgba(255,255,255,.88); }
+.util-type span:nth-child(2), .util-type span:nth-child(4) { color: #9fe3d3; }
+.util-body { padding: 18px 20px 22px; display: flex; flex-direction: column; flex: 1; }
+.util-body h2 { font-size: 21px; margin: 0 0 8px; }
+.util-body p { font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--muted); margin: 0 0 14px; }
+.util-glance { font: 14px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; margin-bottom: 16px; }
+.util-cta { margin-top: auto; font: 600 15px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--accent); }
+.util-tips { margin: 44px 0 24px; background: #12302b; color: #fff; border-radius: 18px; padding: 28px 30px; }
+.util-tips h2 { color: #fff; font-size: 22px; margin: 0 0 18px; }
+.util-tip-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.util-tip-row div { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 16px; }
+.util-tip-row strong { display: block; font: 700 26px/1.1 -apple-system, BlinkMacSystemFont, sans-serif; color: #9fe3d3; margin-bottom: 6px; }
+.util-tip-row span { font: 14px/1.45 -apple-system, BlinkMacSystemFont, sans-serif; color: rgba(255,255,255,.82); }
+@media (max-width: 960px) { .util-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .util-hero { margin: -16px -20px 20px; border-radius: 0; min-height: 280px; }
+  .util-hero::after { background: linear-gradient(0deg, rgba(15,25,40,.85) 0%, rgba(15,25,40,.3) 100%); }
+  .util-hero-text { padding: 90px 20px 22px; }
+  .util-hero h1 { font-size: 29px; }
+  .util-grid, .util-tip-row { grid-template-columns: 1fr; }
+  .util-media { aspect-ratio: 16/9; }
+  .util-tips { padding: 22px 18px; }
+}
+.util-type { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 10px 26px; }
+.util-hero img { object-position: center 45%; }
