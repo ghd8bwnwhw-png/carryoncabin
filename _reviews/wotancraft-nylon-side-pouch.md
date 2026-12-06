@@ -1,6 +1,7 @@
 ---
 title: "Wotancraft Nylon Side Pouch review"
 product: "Wotancraft Nylon Side Pouch"
+brand: "Wotancraft"
 category: "Pouches & organisers"
 published: true
 last_checked: 2026-12-06

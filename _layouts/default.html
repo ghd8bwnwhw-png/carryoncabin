@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  {% unless page.image %}{% assign og = page.photo %}{% unless og %}{% if page.category %}{% assign og = site.category_images[page.category] %}{% endif %}{% endunless %}{% unless og %}{% assign og = site.og_default %}{% endunless %}{% unless og contains '.svg' %}
+  <meta property="og:image" content="{{ og | absolute_url }}">
+  <meta name="twitter:image" content="{{ og | absolute_url }}">{% endunless %}{% endunless %}
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
   {% include head-ads.html %}
 </head>

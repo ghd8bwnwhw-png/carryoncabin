@@ -1,6 +1,7 @@
 ---
 title: "Filson Journeyman Backpack review"
 product: "Filson Journeyman Backpack"
+brand: "Filson"
 category: "Backpacks"
 published: true
 last_checked: 2026-12-06

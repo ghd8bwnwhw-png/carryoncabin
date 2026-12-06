@@ -1,6 +1,7 @@
 ---
 title: "Tumi Alpha 3 carry-on review"
 product: "Tumi Alpha 3 carry-on"
+brand: "Tumi"
 category: "Rollers"
 published: true
 last_checked: 2026-12-05

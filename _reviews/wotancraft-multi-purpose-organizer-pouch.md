@@ -1,6 +1,7 @@
 ---
 title: "Wotancraft Multi-purpose Organizer Pouch review"
 product: "Wotancraft Multi-purpose Organizer Pouch"
+brand: "Wotancraft"
 category: "Pouches & organisers"
 published: true
 last_checked: 2026-12-06
