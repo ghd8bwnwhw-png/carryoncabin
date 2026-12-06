@@ -2,19 +2,18 @@
 title: "Filson 48-Hour Tin Cloth Duffle review"
 product: "Filson 48-Hour Tin Cloth Duffle"
 category: "Duffles & shoulder bags"
-published: false          # change to true when the review is finished
+published: true
 last_checked: 2026-12-05
-rating:                   # your score out of 5, e.g. 4.5 — or leave empty
-verdict: "✍️ One or two sentences: would you buy it again, and for whom?"
-best_for: "✍️ Who should buy it, e.g. business travellers who…"
+rating: 4
+verdict: "A roomy, beautifully organised bag that fits any overhead bin. I would buy it again — ideally in Otter Green — but on long terminal walks a fully packed bag gets heavy on the shoulder."
+best_for: "Business travellers on one- or two-night trips who want quick access to everything — and who usually ride it on a roller handle or don't face long walks."
 how_used: "My bag for two-night trips, carried as a shoulder bag."
 pros:
-  - "✍️ What you like most"
-  - "✍️ Second thing you like"
-  - "✍️ Third thing you like"
+  - "High capacity for a bag that still fits any overhead bin — and under the seat when not fully packed"
+  - "Great organisation: two zip pockets outside, plus two open pockets for quick access"
+  - "Pass-through strap to slide it over a roller handle"
 cons:
-  - "✍️ What annoys you or could be better"
-  - "✍️ Second weak point (optional)"
+  - "Fully packed, it gets uncomfortable on the shoulder or cross-body — not ideal for long terminal-to-terminal walks"
 photo: /assets/photos/filson-48-hour-duffle.jpg
 photo_alt: "Navy Filson 48-Hour duffle with dark leather handles and two front zip pockets"
 ---
@@ -25,8 +24,16 @@ My 48-Hour is an older model, over ten years old, and still in great condition. 
 
 ## What it's like on the road
 
-✍️ What actually happens with it at the airport, on board and at the hotel. One concrete moment is worth more than a list of features.
+The pockets are what make this bag. The two zipped pockets on the front are super convenient. Between them and the body of the bag sit two open pockets, and they are perfect for quick access: gloves, a scarf, a paper boarding pass.
+
+My favourite trick is at security. Everything from my trouser pockets — keys, phone, watch — goes straight into those open pockets. The bag goes through the X-ray, and I collect it all in one go from the conveyor belt.
+
+It fits easily in any overhead bin, and if it isn't fully packed it even goes under the seat in front of me. When I travel with a roller, the pass-through strap slides it over the handle. The weak point shows up on long walks: fully packed, it becomes uncomfortable on the shoulder or carried cross-body.
 
 ## Who should buy it — and who shouldn't
 
-✍️ Who it's right for, and who would be better off with something else.
+**Buy it** if you travel for one or two nights and like everything within reach — it's a classic that lasts: mine is more than ten years old and still in great shape.
+
+**Skip it** if you often walk long distances between terminals with a full bag; a backpack or a roller will be easier on you.
+
+If I bought it again, I'd choose **Otter Green**: it matches my other Filson pieces and shows dust less than navy.
