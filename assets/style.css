@@ -295,3 +295,4 @@ input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accen
 @media (max-width: 640px) { .small-fig { width: 42%; } }
 .body::after { content: ""; display: block; clear: both; } .body h2 { clear: both; }
 .photo-pair.landscape img { aspect-ratio: 4/3; }
+.spec-source { font: 13px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--muted); margin-top: -8px; } .body table td:first-child { font-weight: 600; white-space: nowrap; padding-right: 16px; }
