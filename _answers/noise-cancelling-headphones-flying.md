@@ -2,6 +2,9 @@
 title: "Noise-cancelling headphones for flying: what really matters"
 category: "Travel kit (EDC)"
 last_checked: 2026-12-06
+photo: /assets/photos/airpods-pro-case-grip.jpg
+photo_alt: "Open AirPods Pro 2 case with both earbuds, a black grip strip on the front, resting on an orange leather pouch"
+photo_caption: "My AirPods Pro 2 — the black strip on the case stops it sliding off the seat tray."
 description: "Over-ear or earbuds for flying? What to look for in noise-cancelling headphones: engine-noise cancelling, comfort, battery, wired backup and case size."
 short_answer: "For long flights, over-ear headphones with strong active noise cancelling (ANC) are the most restful; earbuds win on size and for sleeping on your side. Look for comfort over hours, 20+ hours of battery, and a wired or Bluetooth-adapter option for the seat-back screen."
 ---
@@ -36,4 +39,4 @@ Many frequent flyers carry **both**: over-ears for long-haul, earbuds for short 
 - Carry a 2-prong airline adapter only if you fly older aircraft — most modern seats use a single 3.5 mm jack.
 - Charge them in the lounge: some airlines restrict power banks on board.
 
-> **From the founder's travels:** I use Apple AirPods Pro 2. Great noise cancelling, almost no bulk, and comfortable enough to sleep in. The one catch: watch them closely — they love to slip into the gaps around the seat.
+> **From the founder's travels:** I use Apple AirPods Pro 2. Great noise cancelling, almost no bulk, and comfortable enough to sleep in. The one catch: watch them closely — they love to slip into the gaps around the seat. A small grippy strip stuck on the case stops it sliding off the tray table or out of your hand.
