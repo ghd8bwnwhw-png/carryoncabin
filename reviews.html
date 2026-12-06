@@ -1,30 +1,55 @@
 ---
 title: "Gear reviews"
 permalink: /reviews/
+wide: true
 description: "Honest reviews of travel bags, backpacks, rollers, pouches and packing gear — tested on real business trips."
 ---
-<section class="hero hero-split">
-  <div>
-    <h1>Gear reviews</h1>
-    <p>Bags, rollers, pouches and packing gear — bought with our own money and tested on real trips around the world.</p>
+<section class="rev-hero">
+  <div class="rev-hero-text">
+    <span class="eyebrow">Gear reviews</span>
+    <h1>Bags and kit, tested on real trips</h1>
+    <p>Bags, rollers, pouches and packing gear — bought with our own money and tested on real trips around the world. Every photo shows our own gear.</p>
   </div>
-  <img class="hero-img" src="{{ '/assets/photos/gear-collage.jpg' | relative_url }}" alt="Four pieces of travel gear: a black Tumi roller, a navy Filson duffle, an olive Filson backpack and an olive cable pouch">
+  <img src="{{ '/assets/photos/gear-collage.jpg' | relative_url }}" alt="Four pieces of travel gear: a black Tumi roller, a navy Filson duffle, an olive Filson backpack and an olive cable pouch">
 </section>
 
 {% assign live = site.reviews | where_exp: "r", "r.published != false" %}
 {% if live.size == 0 %}<p class="empty">The first reviews are being tested on the road. Check back soon.</p>{% endif %}
 {% assign groups = live | group_by: "category" | sort: "name" %}
-{% for g in groups %}
-<section class="topic">
-  <h2>{{ g.name }}</h2>
-  <ul class="cards">
-    {% assign items = g.items | sort: "title" %}
-    {% for r in items %}
-    <li><a href="{{ r.url | relative_url }}">
-      <div class="q">{{ r.title }}{% if r.rating %} <span class="pill">{{ r.rating }}/5</span>{% endif %}</div>
-      <div class="s">{{ r.verdict | truncate: 140 }}</div>
-    </a></li>
-    {% endfor %}
-  </ul>
-</section>
-{% endfor %}
+
+<nav class="rev-filter" aria-label="Filter reviews by category">
+  <button type="button" class="active" data-cat="all">All</button>
+  {% for g in groups %}<button type="button" data-cat="{{ g.name | slugify }}">{{ g.name }}</button>{% endfor %}
+</nav>
+
+{% assign all = live | sort: "title" %}
+<div class="rev-grid" id="rev-grid">
+  {% for r in all %}
+  <a class="rev-card" data-cat="{{ r.category | slugify }}" href="{{ r.url | relative_url }}">
+    <div class="rev-media">
+      <img src="{{ r.photo | default: '/assets/img/gear-reviews.svg' | relative_url }}" alt="" loading="lazy">
+      {% if r.rating %}<span class="rev-score">{{ r.rating }}<small>/5</small></span>{% endif %}
+    </div>
+    <div class="rev-body">
+      <span class="card-cat">{{ r.category }}</span>
+      <h3>{{ r.product | default: r.title }}</h3>
+      <p>{{ r.verdict | truncate: 130 }}</p>
+      <span class="util-cta">Read the review →</span>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.rev-filter button');
+  var cards = document.querySelectorAll('#rev-grid .rev-card');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      buttons.forEach(function (x) { x.classList.toggle('active', x === b); });
+      var c = b.getAttribute('data-cat');
+      cards.forEach(function (card) { card.hidden = !(c === 'all' || card.getAttribute('data-cat') === c); });
+    });
+  });
+})();
+</script>

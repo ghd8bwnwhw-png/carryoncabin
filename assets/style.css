@@ -363,3 +363,37 @@ input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accen
   .topic-chips img { width: 40px; height: 40px; }
   .topic-chips span { font-size: 13.5px; }
 }
+
+/* ===== Reviews page ===== */
+.rev-hero { display: grid; grid-template-columns: 1.1fr 1fr; background: #12302b; border-radius: 18px; overflow: hidden; margin: 4px 0 24px; }
+.rev-hero-text { padding: 40px 44px; color: #fff; align-self: center; }
+.rev-hero h1 { color: #fff; font-size: 38px; line-height: 1.12; margin: 6px 0 12px; }
+.rev-hero p { color: rgba(255,255,255,.85); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; }
+.rev-hero img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; }
+.rev-group { margin: 0 0 44px; scroll-margin-top: 20px; }
+.rev-group h2 { font-size: 24px; margin: 0 0 16px; }
+.rev-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.rev-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.rev-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(20,30,50,.12); }
+.rev-media { position: relative; aspect-ratio: 4/3; overflow: hidden; background: var(--accent-soft); }
+.rev-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.rev-card:hover .rev-media img { transform: scale(1.04); }
+.rev-score { position: absolute; right: 12px; top: 12px; background: #12302b; color: #fff; font: 700 18px/1 -apple-system, BlinkMacSystemFont, sans-serif; padding: 8px 10px; border-radius: 12px; }
+.rev-score small { font-size: 12px; font-weight: 600; opacity: .75; }
+.rev-body { padding: 16px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+.rev-body h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.3; }
+.rev-body p { margin: 0 0 14px; font: 14.5px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--muted); }
+@media (max-width: 960px) { .rev-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .rev-hero { grid-template-columns: 1fr; margin: -16px -20px 20px; border-radius: 0; }
+  .rev-hero-text { padding: 26px 20px; }
+  .rev-hero h1 { font-size: 28px; }
+  .rev-hero img { min-height: 0; aspect-ratio: 4/3; }
+  .rev-grid { grid-template-columns: 1fr; }
+}
+.rev-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.rev-filter button { font: 600 14px/1 -apple-system, BlinkMacSystemFont, sans-serif; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; cursor: pointer; }
+.rev-filter button:hover { border-color: var(--accent); }
+.rev-filter button.active { background: #12302b; color: #fff; border-color: #12302b; }
+.rev-card[hidden] { display: none; }
+#rev-grid { margin-bottom: 32px; }
