@@ -37,12 +37,10 @@ wide: true
   <h2 class="section-title">Browse by topic</h2>
   <div class="topic-tiles">
     {% for t in site.topics %}
-      {% assign n = site.answers | where: "category", t.name | size %}
       <a class="topic-tile" href="{{ '/topics/' | append: t.slug | append: '/' | relative_url }}">
         <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
         <div class="topic-tile-text">
           <h3>{{ t.name }}</h3>
-          <span>{{ n }} answer{% if n != 1 %}s{% endif %}</span>
         </div>
       </a>
     {% endfor %}

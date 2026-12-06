@@ -8,7 +8,7 @@ description: "Every CarryOn Cabin answer, grouped by topic: flying rules, bags a
 <section class="util-hero answers-hero">
   <img src="{{ '/assets/photos/packed-carry-on.jpg' | relative_url }}" alt="A carry-on bag packed for a business trip">
   <div class="util-hero-text">
-    <span class="eyebrow">{{ site.answers.size }} answers · checked against official sources</span>
+    <span class="eyebrow">Checked against official sources</span>
     <h1>Straight answers for smarter travel</h1>
     <p>Pick a topic, or jump straight to the question you have in mind.</p>
   </div>
@@ -16,8 +16,7 @@ description: "Every CarryOn Cabin answer, grouped by topic: flying rules, bags a
 
 <nav class="topic-chips" aria-label="Topics">
   {% for t in site.topics %}
-    {% assign n = site.answers | where: "category", t.name | size %}
-    <a href="#{{ t.slug }}"><img src="{{ t.image | relative_url }}" alt=""><span>{{ t.name }}</span><em>{{ n }}</em></a>
+    <a href="#{{ t.slug }}"><img src="{{ t.image | relative_url }}" alt=""><span>{{ t.name }}</span></a>
   {% endfor %}
 </nav>
 
@@ -29,7 +28,7 @@ description: "Every CarryOn Cabin answer, grouped by topic: flying rules, bags a
     <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
     <div>
       <h2><a href="{{ '/topics/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a></h2>
-      <p>{{ t.blurb }} <span class="count">{{ items.size }} answer{% if items.size != 1 %}s{% endif %}</span></p>
+      <p>{{ t.blurb }}</p>
     </div>
   </header>
   <ul class="cards grid-2">
