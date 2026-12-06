@@ -2,31 +2,40 @@
 title: "Filson Journeyman Backpack review"
 product: "Filson Journeyman Backpack"
 category: "Backpacks"
-published: false          # change to true when the review is finished
-last_checked: 2026-12-05
-rating:                   # your score out of 5, e.g. 4.5 — or leave empty
-verdict: "✍️ One or two sentences: would you buy it again, and for whom?"
-best_for: "✍️ Who should buy it, e.g. business travellers who…"
-how_used: "My personal item on most flights — it goes under the seat in front of me."
+published: true
+last_checked: 2026-12-06
+rating: 4.5
+verdict: "A slim, bombproof heritage backpack that looks as right in the office as on a trail — and goes under almost any seat. I would buy it again without hesitation; just bring your own pouches, because inside it's one big open space."
+best_for: "Commuters and business travellers who want a weather-resistant, repairable bag for both the office and the weekend — and who like packing with their own pouches."
+how_used: "My personal item on most flights since 2020 — it goes under the seat in front of me."
 pros:
-  - "✍️ What you like most"
-  - "✍️ Second thing you like"
-  - "✍️ Third thing you like"
+  - "Bulletproof heritage build: oil-finish Tin Cloth, Rugged Twill and Bridle Leather that gain character with age and can be re-waxed"
+  - "Slim profile (about 44.5 × 32 × 13 cm, 23 litres): swallows a full workday, yet looks almost empty when lightly packed"
+  - "Comfortable, fuss-free carry: moleskin-lined straps and a padded back, no dangling webbing"
 cons:
-  - "✍️ What annoys you or could be better"
-  - "✍️ Second weak point (optional)"
+  - "Little organisation inside — one padded laptop sleeve and one zip pocket; the large front pocket closes with a single central snap"
+  - "No pass-through strap for a roller handle and no outside bottle pockets; the heavy brass zip teeth can scratch hands or electronics"
 photo: /assets/photos/filson-journeyman-backpack.jpg
 photo_alt: "Olive waxed-canvas Filson Journeyman backpack with a red leather luggage tag, by a window overlooking a marina"
 ---
-
 ## How I use it — the founder's notes
 
-✍️ Two or three sentences: how long you've had it, how many trips, which kind of trips.
+I've carried my Journeyman since 2020. It's a Made-in-USA model from January 2020, and it's my personal item on most flights, under the seat in front of me.
 
 ## What it's like on the road
 
-✍️ What actually happens with it at the airport, on board and at the hotel. One concrete moment is worth more than a list of features.
+It hugs the back without looking bulky or tactical, and the moleskin-lined straps and padded back panel broke in naturally — it carries weight surprisingly well. The padded sleeve takes a 15-inch laptop, according to Filson; in my experience a 14-inch or 16-inch MacBook Pro also slides in comfortably.
+
+Because the soft canvas body has no rigid frame, it squeezes under the seat in front of me on full-service airlines, regional jets included. **One exception:** ultra-low-cost airlines such as Ryanair and Wizz Air limit the free under-seat item to 40 × 30 × 20 cm, and at about 44.5 cm tall the Journeyman is over that — check the [cabin baggage table](/cabin-baggage-allowance/) first.
+
+Two weak points bothered me enough to fix them. I had a professional repair shop add a **pass-through strap** on the back, so it now rides on my roller's handle, and **two extra snaps** on the big front pocket, which originally closes with a single snap in the middle. If you buy one for flying, that small upgrade is worth it.
+
+Inside, it's one big open space. Small things sink to the bottom unless you use pouches — I always do.
+
+One care note: the Tin Cloth is oil-finished. Right after re-waxing, on a warm flight, it can rub off on light-coloured clothes.
 
 ## Who should buy it — and who shouldn't
 
-✍️ Who it's right for, and who would be better off with something else.
+**Buy it** if you want one bag for the office, the plane and a weekend walk, built to last and to be repaired — especially if you can find an older Made-in-USA model.
+
+**Skip it** if you want built-in tech organisation, bottle pockets, or a bag that's a free personal item on Ryanair or Wizz Air.
