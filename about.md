@@ -9,7 +9,7 @@ CarryOn Cabin answers the practical questions that come up before and during a t
 
 ## Who is behind it
 
-CarryOn Cabin was started by a frequent business traveller with top-tier airline status who flies two to three times a month — within Europe and to Asia and the Americas — and tests gear on real trips before recommending it.
+CarryOn Cabin was started by a frequent business traveller with top-tier airline status who flies two to three times a month — today mostly within Europe and to Asia and the Americas, and over the years across Australia, New Zealand and Africa too — and tests gear on real trips before recommending it.
 
 What matters most is efficiency along the whole trip. Not queuing at security, passport control and the gate is priceless. Travelling carry-on only is non-negotiable. And a good lounge is more than a perk: it's a place to work, eat decent and safe food, and sometimes grab a quick shower before the next flight.
 

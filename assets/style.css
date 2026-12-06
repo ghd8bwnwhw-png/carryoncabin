@@ -290,3 +290,8 @@ input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accen
 .photo-pair figure { margin: 0; }
 .photo-pair img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 12px; }
 .photo-pair figcaption { font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--muted); margin-top: 6px; }
+.small-fig { float: right; width: 34%; margin: 4px 0 12px 18px; }
+.small-fig img { border-radius: 10px; }
+@media (max-width: 640px) { .small-fig { width: 42%; } }
+.body::after { content: ""; display: block; clear: both; } .body h2 { clear: both; }
+.photo-pair.landscape img { aspect-ratio: 4/3; }
