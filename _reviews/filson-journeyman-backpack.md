@@ -16,11 +16,11 @@ cons:
   - "Little organisation inside — one padded laptop sleeve and one zip pocket; the large front pocket closes with a single central snap"
   - "No pass-through strap for a roller handle and no outside bottle pockets; the heavy brass zip teeth can scratch hands or electronics"
 photo: /assets/photos/filson-journeyman-backpack.jpg
-photo_alt: "Olive waxed-canvas Filson Journeyman backpack with a red leather luggage tag, by a window overlooking a marina"
+photo_alt: "Otter Green waxed-canvas Filson Journeyman backpack with a red leather luggage tag, by a window overlooking a marina"
 ---
 ## How I use it — the founder's notes
 
-I've carried my Journeyman since 2020. It's a Made-in-USA model from January 2020, and it's my personal item on most flights, under the seat in front of me.
+I've carried my Journeyman since 2020. It's a Made-in-USA model from January 2020 in Otter Green — the same colour I'd pick for my next 48-Hour duffle — and it's my personal item on most flights, under the seat in front of me.
 
 ## What it's like on the road
 
