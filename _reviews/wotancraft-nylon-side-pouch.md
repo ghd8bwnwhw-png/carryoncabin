@@ -43,7 +43,7 @@ It's my charging kit for the lounge and the plane:
 - a **Decqle 65 W universal charger and socket adapter** (7 × 5 × 5 cm, with plugs for different countries),
 - a **couple of USB-C cables**,
 - a **couple of small USB-C to USB-A adapters** — in my experience, many airline seats, lounges and hotel rooms still only have USB-A sockets,
-- the **charging adapter for my e-reader**.
+- the **charging adapter for my Xteink X3 e-reader**.
 
 It all comes out of the bag in one grab.
 
