@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="View through an aircraft window with a travel backpack and a carry-on roller beside it">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc7e4"/><stop offset="1" stop-color="#e9f3f9"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#c9d2dc"/>
+    </linearGradient>
+    <clipPath id="win"><rect x="92" y="52" width="230" height="270" rx="110"/></clipPath>
+  </defs>
+  <rect width="800" height="360" rx="18" fill="#f2e8d5"/>
+  <rect x="0" y="292" width="800" height="68" fill="#e7dbc3"/>
+  <!-- cabin wall + window -->
+  <rect x="62" y="24" width="290" height="326" rx="138" fill="#ffffff"/>
+  <rect x="76" y="36" width="262" height="302" rx="126" fill="#e4e8ec"/>
+  <g clip-path="url(#win)">
+    <rect x="92" y="52" width="230" height="270" fill="url(#sky)"/>
+    <ellipse cx="160" cy="250" rx="90" ry="26" fill="#ffffff" opacity=".9"/>
+    <ellipse cx="270" cy="270" rx="80" ry="22" fill="#ffffff" opacity=".8"/>
+    <ellipse cx="230" cy="120" rx="46" ry="14" fill="#ffffff" opacity=".7"/>
+    <path d="M60 230 L330 168 L338 186 L90 268 Z" fill="url(#wing)"/>
+    <path d="M300 176 L322 132 L334 136 L322 182 Z" fill="#0f6b5c"/>
+  </g>
+  <rect x="92" y="52" width="230" height="270" rx="110" fill="none" stroke="#cfd6dd" stroke-width="6"/>
+  <!-- roller -->
+  <rect x="610" y="118" width="10" height="70" rx="4" fill="#5d6677"/>
+  <rect x="652" y="118" width="10" height="70" rx="4" fill="#5d6677"/>
+  <rect x="604" y="110" width="64" height="14" rx="7" fill="#1d2433"/>
+  <rect x="580" y="182" width="112" height="128" rx="16" fill="#1d2433"/>
+  <rect x="594" y="196" width="84" height="100" rx="10" fill="#2c3547"/>
+  <line x1="636" y1="196" x2="636" y2="296" stroke="#3b4559" stroke-width="4"/>
+  <circle cx="598" cy="318" r="8" fill="#5d6677"/><circle cx="674" cy="318" r="8" fill="#5d6677"/>
+  <!-- backpack -->
+  <path d="M430 150 Q430 104 486 104 L522 104 Q578 104 578 150 L578 300 Q578 316 562 316 L446 316 Q430 316 430 300 Z" fill="#0f6b5c"/>
+  <path d="M470 104 Q470 80 504 80 Q538 80 538 104" fill="none" stroke="#0b5246" stroke-width="10" stroke-linecap="round"/>
+  <rect x="452" y="210" width="104" height="80" rx="12" fill="#0b5246"/>
+  <rect x="452" y="210" width="104" height="14" rx="7" fill="#138a76"/>
+  <rect x="496" y="230" width="16" height="22" rx="4" fill="#d9a441"/>
+  <path d="M440 150 Q504 132 568 150" fill="none" stroke="#138a76" stroke-width="6" stroke-linecap="round"/>
+  <!-- boarding pass -->
+  <g transform="rotate(-8 700 90)">
+    <rect x="652" y="58" width="108" height="58" rx="8" fill="#ffffff"/>
+    <rect x="652" y="58" width="30" height="58" rx="8" fill="#e8735a"/>
+    <rect x="692" y="72" width="54" height="6" rx="3" fill="#cfd6dd"/>
+    <rect x="692" y="86" width="40" height="6" rx="3" fill="#cfd6dd"/>
+    <rect x="692" y="100" width="58" height="6" rx="3" fill="#cfd6dd"/>
+  </g>
+</svg>

@@ -1,0 +1,127 @@
+---
+title: "Cabin baggage allowance by airline (2026)"
+permalink: /cabin-baggage-allowance/
+description: "Cabin bag and personal item size and weight limits for 20 major airlines, checked against each airline's own rules every month — plus a tool to check if your bag fits."
+---
+{% assign data = site.data.cabin_baggage %}
+<article class="tool-page">
+  <p class="crumbs"><a href="{{ '/utilities/' | relative_url }}">Utilities</a> › Cabin baggage</p>
+  <h1>Cabin baggage allowance by airline</h1>
+  <p class="meta">By {{ site.author }} · Rules last reviewed {{ data.last_review | date: "%-d %B %Y" }} · Updated monthly</p>
+
+  <div class="short-answer">
+    <strong>The short version</strong>
+    <p>Most full-service airlines allow one cabin bag of about 55 × 40 × 23 cm plus a personal item of 40 × 30 × 15 cm. Weight limits range from 7 kg (Gulf and Asian carriers) to none at all (US airlines). The cheapest European fares and the low-cost airlines often include only the personal item.</p>
+  </div>
+
+  <section class="fit-checker" id="fit">
+    <h2>Will my bag fit?</h2>
+    <p class="hint">Enter your packed bag's size, including wheels and handles.</p>
+    <div class="fit-inputs">
+      <label>Length <span><input id="fl" type="number" inputmode="decimal" min="0" step="0.5" value="55"> cm</span></label>
+      <label>Width <span><input id="fw" type="number" inputmode="decimal" min="0" step="0.5" value="40"> cm</span></label>
+      <label>Depth <span><input id="fd" type="number" inputmode="decimal" min="0" step="0.5" value="23"> cm</span></label>
+      <label>Weight <span><input id="fk" type="number" inputmode="decimal" min="0" step="0.5" value="8"> kg</span></label>
+    </div>
+    <div id="fit-result" class="fit-result" aria-live="polite"></div>
+  </section>
+
+  {% include ad.html %}
+
+  <section>
+    <h2>Airline by airline</h2>
+    <div class="unit-toggle" role="group" aria-label="Units">
+      <button type="button" data-unit="cm" class="on">cm / kg</button>
+      <button type="button" data-unit="in">inches / lb</button>
+    </div>
+    <div class="table-wrap">
+      <table class="bag-table stack">
+        <thead>
+          <tr><th>Airline</th><th>Cabin bag (Economy)</th><th>Personal item</th><th>Business</th><th>Cheapest fares &amp; notes</th></tr>
+        </thead>
+        <tbody>
+          {% for a in data.airlines %}
+          <tr id="{{ a.code | downcase }}">
+            <td><strong>{{ a.name }}</strong><br><span class="sub">{{ a.alliance }} · {{ a.region }}</span></td>
+            <td data-l="Cabin bag (Economy)">
+              {% if a.cabin_bag.linear_cm %}<span class="m" data-cm="{{ a.cabin_bag.linear_cm }}">{{ a.cabin_bag.linear_cm }} cm</span> total (L+W+D){% else %}<span class="m" data-cm="{{ a.cabin_bag.dims | join: ',' }}">{{ a.cabin_bag.dims | join: ' × ' }} cm</span>{% endif %},
+              {% if a.cabin_bag.kg %}<span class="w" data-kg="{{ a.cabin_bag.kg }}">{{ a.cabin_bag.kg }} kg</span>{% if a.cabin_bag.combined %} incl. personal item{% endif %}{% else %}no weight limit{% endif %}
+              {% if a.cabin_bag.paid %}<span class="pill paid">paid extra</span>{% endif %}
+            </td>
+            <td data-l="Personal item">{% if a.personal_item %}<span class="m" data-cm="{{ a.personal_item | join: ',' }}">{{ a.personal_item | join: ' × ' }} cm</span>{% else %}see notes{% endif %}</td>
+            <td data-l="Business">{{ a.business }}</td>
+            <td data-l="Cheapest fares & notes">{{ a.light_fares }} {{ a.note }}<br><span class="sub"><a href="{{ a.source }}" rel="nofollow noopener" target="_blank">Official rules</a> · checked {{ a.checked | date: "%-d %b %Y" }}</span></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="body">
+    <h2>How to use this table</h2>
+    <ul>
+      <li><strong>Sizes include wheels, handles and side pockets.</strong> Measure your bag packed, not empty.</li>
+      <li><strong>The operating airline's rules apply.</strong> On a codeshare (e.g. an LH flight number flown by another airline), check the airline that actually flies the plane.</li>
+      <li><strong>On a multi-airline trip, pack for the strictest one.</strong> A 10 kg bag that's fine on Iberia is too heavy on Singapore Airlines.</li>
+      <li><strong>Frequent-flyer status can add allowance</strong> — for example, Lufthansa Group lets HON Circle, Senators and Star Alliance Gold members bring a cabin bag even on Economy Basic.</li>
+      <li><strong>Full flights:</strong> most airlines may move compliant cabin bags to the hold free of charge. Keep your power bank, medication and passport in the personal item.</li>
+    </ul>
+
+    <h2>What's changing in Europe</h2>
+    <p>A new EU regulation, published in October 2026, guarantees every passenger a free personal item of up to 40 × 30 × 15 cm and requires airlines to show fares that include a cabin bag by default. Its rules apply from October 2027, so until then each airline's own policy below still applies. We'll update this page when airlines change their rules.</p>
+
+    <p class="sub">We check every airline's official page each month and record the date next to each row. Rules can change between checks — your booking confirmation always has the final word.</p>
+  </section>
+</article>
+
+<script>
+{
+  const AIRLINES = {{ data.airlines | jsonify }};
+  const $ = id => document.getElementById(id);
+  const fmt = n => (Math.round(n * 10) / 10).toString();
+
+  function fits(bag, limit) {
+    const b = [...bag].sort((x, y) => y - x), l = [...limit].sort((x, y) => y - x);
+    return b.every((v, i) => v <= l[i]);
+  }
+  function check() {
+    const bag = [$('fl').value, $('fw').value, $('fd').value].map(Number);
+    const kg = Number($('fk').value);
+    if (bag.some(v => !(v > 0))) { $('fit-result').innerHTML = '<p class="hint">Enter all three dimensions.</p>'; return; }
+    const ok = [], paid = [], heavy = [], big = [];
+    for (const a of AIRLINES) {
+      const c = a.cabin_bag;
+      const sizeOk = c.linear_cm ? bag[0] + bag[1] + bag[2] <= c.linear_cm : fits(bag, c.dims);
+      const weightOk = c.kg == null || !(kg > 0) || kg <= c.kg;
+      if (!sizeOk) big.push(a.name);
+      else if (!weightOk) heavy.push(a.name + ' (max ' + c.kg + ' kg)');
+      else if (c.paid) paid.push(a.name);
+      else ok.push(a.name);
+    }
+    const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    const block = (cls, title, list) => list.length ? `<div class="${cls}"><strong>${title} (${list.length})</strong><p>${list.map(esc).join(', ')}</p></div>` : '';
+    $('fit-result').innerHTML =
+      block('fit-ok', 'Fits as included cabin bag', ok) +
+      block('fit-paid', 'Fits, but only as a paid extra', paid) +
+      block('fit-heavy', 'Right size, too heavy', heavy) +
+      block('fit-no', 'Too big', big) +
+      '<p class="hint">Economy cabin bag on standard fares. The cheapest fares may exclude it — see the notes in the table.</p>';
+  }
+  ['fl', 'fw', 'fd', 'fk'].forEach(id => $(id).addEventListener('input', check));
+  check();
+
+  document.querySelectorAll('.unit-toggle button').forEach(btn => btn.addEventListener('click', () => {
+    const inch = btn.dataset.unit === 'in';
+    document.querySelectorAll('.unit-toggle button').forEach(b => b.classList.toggle('on', b === btn));
+    document.querySelectorAll('.bag-table .m').forEach(el => {
+      const cm = el.dataset.cm.split(',').map(Number);
+      el.textContent = inch ? cm.map(v => fmt(v / 2.54)).join(' × ') + ' in' : cm.join(' × ') + ' cm';
+    });
+    document.querySelectorAll('.bag-table .w').forEach(el => {
+      const kg = Number(el.dataset.kg);
+      el.textContent = inch ? fmt(kg * 2.20462) + ' lb' : kg + ' kg';
+    });
+  }));
+}
+</script>

@@ -1,0 +1,30 @@
+---
+title: "Gear reviews"
+permalink: /reviews/
+description: "Honest reviews of travel bags, backpacks, rollers, pouches and packing gear — tested on real business trips."
+---
+<section class="hero hero-split">
+  <div>
+    <h1>Gear reviews</h1>
+    <p>Bags, rollers, pouches and packing gear — bought with our own money and tested on real trips across Europe, Asia and the Americas.</p>
+  </div>
+  <img class="hero-img" src="{{ '/assets/img/gear-reviews.svg' | relative_url }}" alt="">
+</section>
+
+{% assign live = site.reviews | where_exp: "r", "r.published != false" %}
+{% if live.size == 0 %}<p class="empty">The first reviews are being tested on the road. Check back soon.</p>{% endif %}
+{% assign groups = live | group_by: "category" | sort: "name" %}
+{% for g in groups %}
+<section class="topic">
+  <h2>{{ g.name }}</h2>
+  <ul class="cards">
+    {% assign items = g.items | sort: "title" %}
+    {% for r in items %}
+    <li><a href="{{ r.url | relative_url }}">
+      <div class="q">{{ r.title }}{% if r.rating %} <span class="pill">{{ r.rating }}/5</span>{% endif %}</div>
+      <div class="s">{{ r.verdict | truncate: 140 }}</div>
+    </a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

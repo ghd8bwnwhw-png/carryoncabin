@@ -1,0 +1,51 @@
+---
+layout: default
+title: "Straight answers for smarter travel"
+---
+<section class="hero hero-split">
+  <div>
+    <h1>Straight answers for smarter travel</h1>
+    <p>{{ site.description }}</p>
+  </div>
+  <figure class="hero-photo">
+    <img class="hero-img" src="{{ '/assets/photos/wing-over-alps.jpg' | relative_url }}" alt="Aircraft wing and engine above clouds and green valleys, seen from a window seat">
+    <figcaption>Somewhere over the Alps, from a window seat.</figcaption>
+  </figure>
+</section>
+
+{% assign groups = site.answers | group_by: "category" | sort: "name" %}
+{% for g in groups %}
+<section class="topic">
+  {% assign illo = site.category_images[g.name] %}
+  {% if illo %}<img class="topic-img" src="{{ illo | relative_url }}" alt="">{% endif %}
+  <h2>{{ g.name }}</h2>
+  <ul class="cards">
+    {% assign items = g.items | sort: "title" %}
+    {% for a in items %}
+    <li><a href="{{ a.url | relative_url }}">
+      <div class="q">{{ a.title }}</div>
+      <div class="s">{{ a.short_answer | truncate: 140 }}</div>
+    </a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section class="topic">
+  <h2>Utilities</h2>
+  <ul class="cards">
+    <li><a href="{{ '/cabin-baggage-allowance/' | relative_url }}"><div class="q">Cabin baggage allowance by airline</div><div class="s">20 airlines, checked monthly — and see where your bag fits.</div></a></li>
+    <li><a href="{{ '/currency-converter/' | relative_url }}"><div class="q">Currency converter</div><div class="s">Reference rates and how to avoid bad exchange rates abroad.</div></a></li>
+    <li><a href="{{ '/unit-converter/' | relative_url }}"><div class="q">Unit converter</div><div class="s">cm, kg, ml, °C and km to imperial — and back.</div></a></li>
+  </ul>
+</section>
+
+<section class="topic reviews-teaser">
+  <a href="{{ '/reviews/' | relative_url }}">
+    <img src="{{ '/assets/img/gear-reviews.svg' | relative_url }}" alt="">
+    <div>
+      <h2>Gear reviews</h2>
+      <p>Backpacks, rollers, pouches and packing cubes — tested on real trips. See the reviews →</p>
+    </div>
+  </a>
+</section>

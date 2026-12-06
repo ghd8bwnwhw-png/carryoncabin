@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<article class="answer review">
+  <p class="crumbs"><a href="{{ '/reviews/' | relative_url }}">Gear reviews</a> › {{ page.category }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">By {{ site.author }} · Tested on real trips · Last updated {{ page.last_checked | date: "%-d %B %Y" }}</p>
+
+  {% if page.published == false %}
+  <p class="draft-flag">Draft — hidden from the live site until you change <code>published: false</code> to <code>true</code>.</p>
+  {% endif %}
+
+  {% if page.photo %}
+  <figure class="lead-img">
+    <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: page.title }}">
+    {% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}
+  </figure>
+  {% else %}
+  <figure class="lead-img photo-slot">
+    <img src="{{ '/assets/img/gear-reviews.svg' | relative_url }}" alt="">
+    <figcaption>Add your own photo of the {{ page.product }} here (see the setup guide).</figcaption>
+  </figure>
+  {% endif %}
+
+  <div class="verdict">
+    <div class="verdict-top">
+      <strong>Verdict</strong>
+      {% if page.rating %}<span class="rating" aria-label="{{ page.rating }} out of 5">{{ page.rating }}<small>/5</small></span>{% endif %}
+    </div>
+    <p>{{ page.verdict }}</p>
+    <dl>
+      {% if page.best_for %}<dt>Best for</dt><dd>{{ page.best_for }}</dd>{% endif %}
+      {% if page.how_used %}<dt>How I use it</dt><dd>{{ page.how_used }}</dd>{% endif %}
+    </dl>
+  </div>
+
+  {% if page.pros or page.cons %}
+  <div class="pros-cons">
+    <div class="pros"><h2>What I like</h2><ul>{% for p in page.pros %}<li>{{ p }}</li>{% endfor %}</ul></div>
+    <div class="cons"><h2>What could be better</h2><ul>{% for c in page.cons %}<li>{{ c }}</li>{% endfor %}</ul></div>
+  </div>
+  {% endif %}
+
+  {% include ad.html %}
+
+  <div class="body">
+    {{ content }}
+  </div>
+
+  <p class="review-note">I bought this product myself. Nobody paid for this review. If a link on this page earns a commission, it is marked and the price stays the same — see the <a href="{{ '/disclosure/' | relative_url }}">advertising disclosure</a>.</p>
+</article>

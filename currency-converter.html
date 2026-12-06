@@ -1,0 +1,72 @@
+---
+title: "Currency converter for travellers"
+permalink: /currency-converter/
+description: "Quick currency converter using official central-bank reference rates, plus how to avoid bad exchange rates when paying abroad."
+---
+<article class="tool-page">
+  <p class="crumbs"><a href="{{ '/utilities/' | relative_url }}">Utilities</a> › Currency converter</p>
+  <h1>Currency converter</h1>
+  <p class="meta">Central-bank reference rates, refreshed daily</p>
+
+  <section class="converter" id="cc">
+    <div class="conv-row">
+      <label>Amount <input id="amt" type="number" inputmode="decimal" min="0" step="any" value="100"></label>
+      <label>From <select id="from"></select></label>
+      <button type="button" id="swap" class="swap" aria-label="Swap currencies">⇄</button>
+      <label>To <select id="to"></select></label>
+    </div>
+    <p class="big-result" id="out">Loading rates…</p>
+    <p class="hint" id="rate-note"></p>
+  </section>
+
+  {% include ad.html %}
+
+  <section class="body">
+    <h2>The rate you see vs the rate you pay</h2>
+    <p>This converter shows the <strong>reference rate</strong> published by central banks — the fairest benchmark there is. What you actually pay depends on how you pay:</p>
+    <ul>
+      <li><strong>Card terminals abroad asking "pay in your home currency or in local currency?"</strong> — always choose the <em>local</em> currency. Choosing your home currency (called dynamic currency conversion) lets the shop's bank set the rate, often several percent worse.</li>
+      <li><strong>Airport exchange desks</strong> usually have the widest margins. Withdraw a small amount from an ATM instead, and decline the ATM's own conversion offer for the same reason.</li>
+      <li><strong>Cards without foreign-transaction fees</strong> are usually the cheapest way to pay. Check your card's fee table before you travel.</li>
+    </ul>
+    <p class="sub">Rates are reference rates for information only; banks and card issuers apply their own rates and fees. Rate data: <a href="https://frankfurter.dev" rel="nofollow noopener" target="_blank">Frankfurter</a>, based on central-bank sources.</p>
+  </section>
+</article>
+
+<script>
+{
+  const COMMON = ['CHF','EUR','USD','GBP','JPY','CNY','HKD','SGD','AED','QAR','THB','INR','AUD','CAD','SEK','NOK','DKK','PLN','CZK','HUF','TRY','KRW','BRL','MXN','ZAR'];
+  const $ = id => document.getElementById(id);
+  let rates = null, date = '';
+  const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
+  function fill(list) {
+    const opts = list.map(c => `<option value="${c}">${c}</option>`).join('');
+    $('from').innerHTML = opts; $('to').innerHTML = opts;
+    $('from').value = store.get('cc-from') || 'CHF';
+    $('to').value = store.get('cc-to') || 'EUR';
+  }
+  function convert() {
+    if (!rates) return;
+    const a = Number($('amt').value), f = $('from').value, t = $('to').value;
+    const r = rates[t] / rates[f];
+    const nf = new Intl.NumberFormat(undefined, { maximumFractionDigits: r * a < 10 ? 4 : 2 });
+    $('out').textContent = `${nf.format(a || 0)} ${f} = ${nf.format((a || 0) * r)} ${t}`;
+    $('rate-note').textContent = `1 ${f} = ${new Intl.NumberFormat(undefined, { maximumFractionDigits: 4 }).format(r)} ${t} · reference rate of ${date}`;
+    store.set('cc-from', f); store.set('cc-to', t);
+  }
+  ['amt', 'from', 'to'].forEach(id => $(id).addEventListener('input', convert));
+  $('swap').addEventListener('click', () => { const f = $('from').value; $('from').value = $('to').value; $('to').value = f; convert(); });
+
+  fetch('https://api.frankfurter.dev/v2/rates?base=EUR')
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(list => {
+      rates = { EUR: 1 };
+      for (const row of list) { if (typeof row.rate === 'number') { rates[String(row.quote)] = row.rate; date = String(row.date); } }
+      fill(COMMON.filter(c => rates[c]));
+      convert();
+    })
+    .catch(() => { $('out').textContent = 'Rates are unavailable right now. Please try again later.'; });
+}
+</script>

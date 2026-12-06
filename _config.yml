@@ -1,0 +1,52 @@
+# ------------------------------------------------------------
+#  SITE SETTINGS  —  the only file you normally need to edit
+# ------------------------------------------------------------
+title: "CarryOn Cabin"
+tagline: "Straight answers for smarter travel — bags, kit and flying well."
+description: "Practical answers to common travel questions: carry-on rules, power banks, travel EDC kits, backpacks, business class and lounges."
+author: "CarryOn Cabin"           # brand byline shown on every page (no personal name)
+contact_email: "carryoncabin@gmail.com" # use a dedicated mailbox, not your work address
+
+# Your domain (already registered at Infomaniak)
+url: "https://www.carryoncabin.com"
+baseurl: ""
+
+# ------------------------------------------------------------
+#  GOOGLE ADSENSE  —  leave empty until AdSense gives you an ID
+#  Example: "ca-pub-1234567890123456"
+# ------------------------------------------------------------
+adsense_client: ""
+# Optional: the number of one "display ad unit" you create in AdSense
+# (e.g. "1234567890"). Leave empty to rely on AdSense "Auto ads" only.
+adsense_slot: ""
+
+# ------------------------------------------------------------
+#  Technical settings — no need to touch
+# ------------------------------------------------------------
+lang: en
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+collections:
+  answers:
+    output: true
+    permalink: /:name/
+  reviews:
+    output: true
+    permalink: /reviews/:name/
+
+# Illustration shown at the top of each answer, by category
+category_images:
+  "Flying rules": "/assets/photos/aircraft-window.jpg"
+  "Bags & packing": "/assets/photos/packed-carry-on.jpg"
+  "Travel kit (EDC)": "/assets/img/travel-kit.svg"
+  "Business class & lounges": "/assets/photos/lounge-bar.jpg"
+defaults:
+  - scope: { path: "", type: "answers" }
+    values: { layout: "answer" }
+  - scope: { path: "", type: "reviews" }
+    values: { layout: "review" }
+  - scope: { path: "" }
+    values: { layout: "default" }

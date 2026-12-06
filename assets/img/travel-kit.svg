@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="A travel kit laid out flat: pouch, cables, charger, adapter, earplugs and plasters">
+  <rect width="800" height="300" rx="18" fill="#f2e8d5"/>
+  <!-- pouch -->
+  <rect x="90" y="70" width="250" height="160" rx="22" fill="#5d4a3a"/>
+  <rect x="104" y="84" width="222" height="132" rx="14" fill="#6f5a48"/>
+  <rect x="90" y="70" width="250" height="18" rx="9" fill="#3a2e24"/>
+  <rect x="300" y="64" width="22" height="30" rx="6" fill="#d9a441"/>
+  <!-- cable coil -->
+  <circle cx="440" cy="110" r="44" fill="none" stroke="#1d2433" stroke-width="7"/>
+  <circle cx="440" cy="110" r="30" fill="none" stroke="#1d2433" stroke-width="7"/>
+  <rect x="478" y="132" width="34" height="14" rx="5" fill="#5d6677"/>
+  <!-- charger -->
+  <rect x="560" y="70" width="80" height="80" rx="14" fill="#ffffff"/>
+  <rect x="580" y="92" width="10" height="20" rx="3" fill="#cfd6dd"/>
+  <rect x="610" y="92" width="10" height="20" rx="3" fill="#cfd6dd"/>
+  <!-- adapter -->
+  <rect x="664" y="80" width="70" height="60" rx="10" fill="#0f6b5c"/>
+  <circle cx="686" cy="110" r="5" fill="#e6f2ef"/><circle cx="712" cy="110" r="5" fill="#e6f2ef"/>
+  <!-- first aid pouch -->
+  <rect x="400" y="180" width="130" height="80" rx="14" fill="#ffffff"/>
+  <rect x="455" y="196" width="20" height="48" rx="4" fill="#e8735a"/>
+  <rect x="441" y="210" width="48" height="20" rx="4" fill="#e8735a"/>
+  <!-- earplugs -->
+  <ellipse cx="580" cy="220" rx="16" ry="11" fill="#d9a441"/>
+  <ellipse cx="616" cy="226" rx="16" ry="11" fill="#d9a441"/>
+  <!-- pen -->
+  <rect x="660" y="200" width="100" height="12" rx="6" fill="#1d2433" transform="rotate(-18 710 206)"/>
+  <!-- plasters -->
+  <rect x="150" y="246" width="80" height="22" rx="11" fill="#e7c9a6"/>
+  <rect x="178" y="250" width="24" height="14" rx="3" fill="#d6b48c"/>
+</svg>

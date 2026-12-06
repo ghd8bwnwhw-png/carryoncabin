@@ -1,0 +1,233 @@
+# ------------------------------------------------------------------
+# Cabin baggage allowances — the single source for the table and the
+# "Will my bag fit?" checker on /cabin-baggage-allowance/
+#
+# Updated monthly. Each airline has its own `checked` date and `source`.
+# Dimensions in cm (length, width, depth). kg: null = no published limit.
+# `linear_cm` is used instead of dims when the airline only publishes a
+# sum of length + width + depth.
+# ------------------------------------------------------------------
+last_review: 2026-12-06
+
+airlines:
+
+  - name: Lufthansa
+    code: LH
+    region: Europe
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 8 }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags × 8 kg + personal item"
+    light_fares: "Economy Basic (short/medium-haul): personal item only. HON Circle, Senator and Star Alliance Gold may still bring a cabin bag."
+    source: https://www.lufthansa.com/gb/en/carry-on-baggage
+    checked: 2026-12-06
+
+  - name: SWISS
+    code: LX
+    region: Europe
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 8 }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags × 8 kg + personal item"
+    light_fares: "Economy Basic (short/medium-haul): personal item only; status exception as Lufthansa."
+    source: https://www.swiss.com/gb/en/prepare/baggage/hand-baggage
+    checked: 2026-12-06
+
+  - name: Austrian Airlines
+    code: OS
+    region: Europe
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 8 }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags × 8 kg + personal item"
+    light_fares: "Economy Basic (short/medium-haul): personal item only; status exception as Lufthansa."
+    source: https://www.austrian.com/at/en/handgepaeck
+    checked: 2026-12-06
+
+  - name: Brussels Airlines
+    code: SN
+    region: Europe
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 8 }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags × 8 kg + personal item"
+    light_fares: "Economy Basic (short/medium-haul): personal item only; status exception as Lufthansa."
+    source: https://www.brusselsairlines.com/us/en/extra-services/baggage/carry-on-baggage
+    checked: 2026-12-06
+
+  - name: ITA Airways
+    code: AZ
+    region: Europe
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 8 }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags × 8 kg + personal item"
+    light_fares: "Economy Basic: personal item only; a cabin bag can be bought up to 2 h before departure."
+    source: https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/baggage/carry-on-baggage
+    checked: 2026-12-06
+
+  - name: Air France
+    code: AF
+    region: Europe
+    alliance: SkyTeam
+    cabin_bag: { pieces: 1, dims: [55, 35, 25], kg: 12, combined: true }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags + personal item, 18 kg combined"
+    light_fares: "Economy Basic: no cabin bag (personal item only); a hand-baggage option can be bought."
+    note: "12 kg is the combined limit for cabin bag + personal item."
+    source: https://wwws.airfrance.co.uk/information/bagages/bagage-cabine-soute
+    checked: 2026-12-06
+
+  - name: KLM
+    code: KL
+    region: Europe
+    alliance: SkyTeam
+    cabin_bag: { pieces: 1, dims: [55, 35, 25], kg: 12, combined: true }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags + personal item, 18 kg combined"
+    light_fares: "Economy Basic: no cabin bag (personal item only); a hand-baggage option can be bought."
+    note: "12 kg is the combined limit for cabin bag + personal item."
+    source: https://www.klm.com/information/baggage/hand-baggage-allowance
+    checked: 2026-12-06
+
+  - name: British Airways
+    code: BA
+    region: Europe
+    alliance: oneworld
+    cabin_bag: { pieces: 1, dims: [56, 45, 25], kg: 23 }
+    personal_item: [40, 30, 15]
+    business: "Same as economy: 1 cabin bag + 1 handbag, 23 kg each"
+    light_fares: "Economy Basic still includes the cabin bag and handbag."
+    source: https://www.britishairways.com/content/en/gb/information/baggage-essentials
+    checked: 2026-12-06
+
+  - name: Iberia
+    code: IB
+    region: Europe
+    alliance: oneworld
+    cabin_bag: { pieces: 1, dims: [56, 40, 25], kg: 10 }
+    personal_item: [40, 30, 15]
+    business: "1 bag × 14 kg (short/medium-haul); 2 bags × 14 kg (long-haul or connecting to long-haul)"
+    light_fares: "All fares include the 10 kg cabin bag."
+    source: https://iberia.com/es/hand/luggage
+    checked: 2026-12-06
+
+  - name: Turkish Airlines
+    code: TK
+    region: Europe / Middle East
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 8 }
+    personal_item: [40, 30, 15]
+    business: "2 cabin bags × 8 kg (16 kg total) + personal item"
+    note: "Personal item max 4 kg."
+    source: https://www.turkishairlines.com/en-ch/any-questions/carry-on-baggage/
+    checked: 2026-12-06
+
+  - name: easyJet
+    code: U2
+    region: Europe (low-cost)
+    alliance: "—"
+    cabin_bag: { pieces: 1, dims: [56, 45, 25], kg: 15, paid: true }
+    personal_item: [45, 36, 20]
+    business: "—"
+    light_fares: "Free: small under-seat bag only (45 × 36 × 20 cm, 15 kg). The large cabin bag must be booked, or comes with Up Front/Extra Legroom seats, easyJet Plus or Inclusive Plus."
+    source: https://www.easyjet.com/en/help/baggage/cabin-bags
+    checked: 2026-12-06
+
+  - name: Ryanair
+    code: FR
+    region: Europe (low-cost)
+    alliance: "—"
+    cabin_bag: { pieces: 1, dims: [55, 40, 20], kg: 10, paid: true }
+    personal_item: [40, 30, 20]
+    business: "—"
+    light_fares: "Free: small personal bag only (40 × 30 × 20 cm). The 10 kg cabin bag needs 'Priority & 2 Cabin Bags'."
+    source: https://help.ryanair.com/hc/en-gb/articles/12888036565521
+    checked: 2026-12-06
+
+  - name: Wizz Air
+    code: W6
+    region: Europe (low-cost)
+    alliance: "—"
+    cabin_bag: { pieces: 1, dims: [55, 40, 23], kg: 10, paid: true }
+    personal_item: [40, 30, 20]
+    business: "—"
+    light_fares: "Free: carry-on bag under the seat (40 × 30 × 20 cm, 10 kg). The trolley bag needs WIZZ Priority."
+    source: https://ssr-weu2.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance
+    checked: 2026-12-06
+
+  - name: Emirates
+    code: EK
+    region: Middle East
+    alliance: "—"
+    cabin_bag: { pieces: 1, dims: [55, 38, 22], kg: 7 }
+    personal_item: null
+    business: "2 pieces: briefcase (45 × 35 × 20 cm) + handbag or garment bag, 7 kg each"
+    note: "Premium Economy: 1 bag × 10 kg."
+    source: https://emirates.com/english/before-you-fly/baggage/cabin-baggage-rules
+    checked: 2026-12-06
+
+  - name: Qatar Airways
+    code: QR
+    region: Middle East
+    alliance: oneworld
+    cabin_bag: { pieces: 1, dims: [50, 37, 25], kg: 7 }
+    personal_item: null
+    business: "2 pieces, 15 kg total"
+    source: https://www.qatarairways.com/en-gr/baggage/allowance.html
+    checked: 2026-12-06
+
+  - name: Singapore Airlines
+    code: SQ
+    region: Asia
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, linear_cm: 115, kg: 7 }
+    personal_item: null
+    business: "2 pieces × 7 kg (each max 115 cm L+W+D)"
+    note: "One extra small item (e.g. handbag or laptop bag, max 40 × 30 × 10 cm) is allowed."
+    source: https://www.singaporeair.com/en_UK/travel-info/baggage/cabin-baggage/
+    checked: 2026-12-06
+
+  - name: Cathay Pacific
+    code: CX
+    region: Asia
+    alliance: oneworld
+    cabin_bag: { pieces: 1, dims: [56, 36, 23], kg: 7 }
+    personal_item: [40, 30, 15]
+    business: "1 bag × 10 kg + small item (First: 15 kg)"
+    note: "Size 56 × 36 × 23 cm as widely reported; Cathay's FAQ confirms 1 bag + 1 small item."
+    source: https://www.cathaypacific.com/cx/en_TW/faqs/baggage/cabin-baggage-allowance/what-is-my-carry-on-baggage-allowance.html
+    checked: 2026-12-06
+
+  - name: United Airlines
+    code: UA
+    region: North America
+    alliance: Star Alliance
+    cabin_bag: { pieces: 1, dims: [56, 35, 23], kg: null }
+    personal_item: [43, 25, 22]
+    business: "Same allowance as economy"
+    light_fares: "Basic Economy: personal item only on most routes (cabin bag allowed across the Atlantic, the Pacific and to South America)."
+    source: https://www.united.com/carryonbaggage
+    checked: 2026-12-06
+
+  - name: Delta Air Lines
+    code: DL
+    region: North America
+    alliance: SkyTeam
+    cabin_bag: { pieces: 1, dims: [56, 35, 23], kg: null }
+    personal_item: null
+    business: "Same allowance as economy"
+    note: "Personal item must fit under the seat (no fixed size). Weight limits apply when departing Beijing, Shanghai (10 kg) and Singapore (7 kg)."
+    source: https://www.delta.com/us/en/baggage/carry-on-baggage
+    checked: 2026-12-06
+
+  - name: American Airlines
+    code: AA
+    region: North America
+    alliance: oneworld
+    cabin_bag: { pieces: 1, dims: [56, 36, 23], kg: null }
+    personal_item: [45, 35, 20]
+    business: "Same allowance as economy"
+    light_fares: "Basic Economy now includes 1 cabin bag + 1 personal item."
+    source: https://www.aa.com/i18n/travel-info/baggage/carry-on-baggage.jsp
+    checked: 2026-12-06

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="An open clamshell carry-on packed with packing cubes">
+  <rect width="800" height="300" rx="18" fill="#e6f2ef"/>
+  <rect y="238" width="800" height="62" fill="#d2e8e1"/>
+  <!-- lid -->
+  <path d="M150 70 L420 70 Q436 70 436 86 L436 150 L134 150 L134 86 Q134 70 150 70 Z" fill="#1d2433"/>
+  <rect x="152" y="86" width="266" height="54" rx="8" fill="#2c3547"/>
+  <rect x="160" y="96" width="120" height="34" rx="6" fill="#3b4559"/>
+  <!-- base -->
+  <rect x="126" y="150" width="318" height="96" rx="14" fill="#1d2433"/>
+  <rect x="140" y="160" width="290" height="76" rx="8" fill="#2c3547"/>
+  <!-- cubes -->
+  <rect x="148" y="166" width="96" height="64" rx="8" fill="#0f6b5c"/>
+  <rect x="148" y="166" width="96" height="10" rx="5" fill="#138a76"/>
+  <rect x="250" y="166" width="96" height="64" rx="8" fill="#e8735a"/>
+  <rect x="250" y="166" width="96" height="10" rx="5" fill="#f08c75"/>
+  <rect x="352" y="166" width="70" height="30" rx="6" fill="#d9a441"/>
+  <rect x="352" y="200" width="70" height="30" rx="6" fill="#9cc7e4"/>
+  <!-- folded shirt + shoes beside -->
+  <rect x="510" y="168" width="130" height="70" rx="10" fill="#ffffff"/>
+  <path d="M545 168 L575 192 L605 168" fill="none" stroke="#cfd6dd" stroke-width="5"/>
+  <rect x="510" y="150" width="130" height="22" rx="8" fill="#f4f6f8"/>
+  <path d="M664 226 Q664 196 694 196 L720 196 Q744 196 744 216 L744 238 L664 238 Z" fill="#5d4a3a"/>
+  <rect x="660" y="232" width="88" height="8" rx="4" fill="#3a2e24"/>
+  <!-- tag -->
+  <path d="M444 170 Q474 160 486 120" fill="none" stroke="#5d6677" stroke-width="3"/>
+  <rect x="472" y="88" width="34" height="44" rx="6" fill="#d9a441" transform="rotate(14 489 110)"/>
+</svg>

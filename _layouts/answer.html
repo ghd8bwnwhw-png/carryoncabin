@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<article class="answer">
+  <p class="crumbs"><a href="{{ '/' | relative_url }}">Answers</a> › {{ page.category }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">By {{ site.author }} · Last checked {{ page.last_checked | date: "%-d %B %Y" }}</p>
+
+  {% if page.photo %}
+  <figure class="lead-img">
+    <img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | default: page.title }}">
+    {% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}
+  </figure>
+  {% else %}{% assign illo = site.category_images[page.category] %}{% if illo %}
+  <figure class="lead-img illo"><img src="{{ illo | relative_url }}" alt=""></figure>
+  {% endif %}{% endif %}
+
+  {% if page.short_answer %}
+  <div class="short-answer">
+    <strong>Short answer</strong>
+    <p>{{ page.short_answer }}</p>
+  </div>
+  {% endif %}
+
+  {% include ad.html %}
+
+  <div class="body">
+    {{ content }}
+  </div>
+
+  {% include ad.html %}
+
+  {% assign related = site.answers | where: "category", page.category %}
+  {% if related.size > 1 %}
+  <aside class="related">
+    <h2>More on {{ page.category }}</h2>
+    <ul>
+      {% for r in related %}{% if r.url != page.url %}
+      <li><a href="{{ r.url | relative_url }}">{{ r.title }}</a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+</article>

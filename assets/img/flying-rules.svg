@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="A power bank next to a security tray and a departing plane">
+  <rect width="800" height="300" rx="18" fill="#dbe9f4"/>
+  <rect y="230" width="800" height="70" fill="#c8dbea"/>
+  <!-- security tray -->
+  <path d="M120 200 L420 200 L400 250 L140 250 Z" fill="#5d6677"/>
+  <path d="M132 196 L408 196 L402 210 L138 210 Z" fill="#7c8698"/>
+  <!-- power bank -->
+  <rect x="190" y="110" width="170" height="96" rx="18" fill="#1d2433"/>
+  <rect x="206" y="126" width="104" height="34" rx="8" fill="#2c3547"/>
+  <rect x="212" y="132" width="22" height="22" rx="4" fill="#3ccf9b"/>
+  <rect x="238" y="132" width="22" height="22" rx="4" fill="#3ccf9b"/>
+  <rect x="264" y="132" width="22" height="22" rx="4" fill="#3ccf9b"/>
+  <rect x="290" y="132" width="14" height="22" rx="4" fill="#2c3547"/>
+  <rect x="206" y="172" width="60" height="8" rx="4" fill="#5d6677"/>
+  <text x="206" y="196" font-family="-apple-system,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#cfd6dd">37 Wh</text>
+  <circle cx="336" cy="176" r="12" fill="#e4e8ec"/>
+  <!-- check badge -->
+  <circle cx="372" cy="104" r="26" fill="#0f6b5c"/>
+  <path d="M360 104 L369 113 L386 95" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- plane -->
+  <g transform="translate(560 120) rotate(-16)">
+    <rect x="-90" y="-12" width="180" height="24" rx="12" fill="#ffffff"/>
+    <path d="M-10 -8 L-60 -70 L-36 -70 L30 -8 Z" fill="#e4e8ec"/>
+    <path d="M-10 8 L-60 70 L-36 70 L30 8 Z" fill="#cfd6dd"/>
+    <path d="M-80 -8 L-100 -40 L-86 -40 L-60 -8 Z" fill="#0f6b5c"/>
+    <circle cx="70" cy="0" r="5" fill="#9cc7e4"/><circle cx="50" cy="0" r="4" fill="#9cc7e4"/><circle cx="34" cy="0" r="4" fill="#9cc7e4"/>
+  </g>
+  <path d="M470 220 Q560 210 640 160" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+</svg>

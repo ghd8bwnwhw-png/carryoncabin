@@ -1,0 +1,85 @@
+---
+title: "Unit converter for travellers"
+permalink: /unit-converter/
+description: "Convert cm and inches, kg and pounds, ml and fluid ounces, Celsius and Fahrenheit, km and miles — with the numbers travellers need most."
+---
+<article class="tool-page">
+  <p class="crumbs"><a href="{{ '/utilities/' | relative_url }}">Utilities</a> › Unit converter</p>
+  <h1>Unit converter</h1>
+  <p class="meta">Metric ⇄ imperial, for bags, liquids, weather and distances</p>
+
+  <section class="converter" id="uc">
+    <div class="tabs" role="tablist">
+      <button type="button" data-cat="length" class="on">Length</button>
+      <button type="button" data-cat="weight">Weight</button>
+      <button type="button" data-cat="volume">Liquids</button>
+      <button type="button" data-cat="temp">Temperature</button>
+      <button type="button" data-cat="dist">Distance</button>
+    </div>
+    <div class="conv-row">
+      <label>Value <input id="uv" type="number" inputmode="decimal" step="any" value="55"></label>
+      <label>From <select id="uf"></select></label>
+      <button type="button" id="uswap" class="swap" aria-label="Swap units">⇄</button>
+      <label>To <select id="ut"></select></label>
+    </div>
+    <p class="big-result" id="uout"></p>
+  </section>
+
+  {% include ad.html %}
+
+  <section class="body">
+    <h2>Numbers worth knowing before you fly</h2>
+    <table>
+      <thead><tr><th>What</th><th>Metric</th><th>Imperial</th></tr></thead>
+      <tbody>
+        <tr><td>Standard European cabin bag</td><td>55 × 40 × 23 cm</td><td>21.7 × 15.7 × 9.1 in</td></tr>
+        <tr><td>US cabin bag limit</td><td>56 × 36 × 23 cm</td><td>22 × 14 × 9 in</td></tr>
+        <tr><td>Personal item (EU standard)</td><td>40 × 30 × 15 cm</td><td>15.7 × 11.8 × 5.9 in</td></tr>
+        <tr><td>Typical cabin bag weight limit</td><td>8 kg</td><td>17.6 lb</td></tr>
+        <tr><td>Standard checked bag</td><td>23 kg</td><td>50.7 lb</td></tr>
+        <tr><td>Liquids container limit</td><td>100 ml</td><td>3.4 fl oz</td></tr>
+        <tr><td>Comfortable cabin temperature</td><td>22 °C</td><td>72 °F</td></tr>
+      </tbody>
+    </table>
+  </section>
+</article>
+
+<script>
+{
+  // factor = value of 1 unit in the category's base unit (temp handled separately)
+  const CATS = {
+    length: { def: ['cm', 'in', 55], u: { mm: 0.1, cm: 1, m: 100, in: 2.54, ft: 30.48 } },
+    weight: { def: ['kg', 'lb', 23], u: { g: 0.001, kg: 1, lb: 0.45359237, oz: 0.028349523 } },
+    volume: { def: ['ml', 'fl oz (US)', 100], u: { ml: 1, l: 1000, 'fl oz (US)': 29.5735, 'fl oz (UK)': 28.4131, 'gal (US)': 3785.41 } },
+    temp:   { def: ['°C', '°F', 22], u: { '°C': 1, '°F': 1 } },
+    dist:   { def: ['km', 'mi', 100], u: { m: 0.001, km: 1, mi: 1.609344, 'nautical mi': 1.852 } }
+  };
+  const $ = id => document.getElementById(id);
+  let cat = 'length';
+  function setCat(c) {
+    cat = c;
+    const units = Object.keys(CATS[c].u);
+    const opts = units.map(u => `<option>${u}</option>`).join('');
+    $('uf').innerHTML = opts; $('ut').innerHTML = opts;
+    [$('uf').value, $('ut').value, $('uv').value] = CATS[c].def;
+    document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.cat === c));
+    calc();
+  }
+  function calc() {
+    const v = Number($('uv').value), f = $('uf').value, t = $('ut').value;
+    let r;
+    if (cat === 'temp') {
+      const c = f === '°C' ? v : (v - 32) * 5 / 9;
+      r = t === '°C' ? c : c * 9 / 5 + 32;
+    } else {
+      r = v * CATS[cat].u[f] / CATS[cat].u[t];
+    }
+    const nf = new Intl.NumberFormat(undefined, { maximumFractionDigits: Math.abs(r) < 10 ? 2 : 1 });
+    $('uout').textContent = `${nf.format(v || 0)} ${f} = ${nf.format(r || 0)} ${t}`;
+  }
+  document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => setCat(b.dataset.cat)));
+  ['uv', 'uf', 'ut'].forEach(id => $(id).addEventListener('input', calc));
+  $('uswap').addEventListener('click', () => { const f = $('uf').value; $('uf').value = $('ut').value; $('ut').value = f; calc(); });
+  setCat('length');
+}
+</script>
