@@ -2,6 +2,9 @@
 title: "Can I take a power bank on a plane in 2026?"
 category: "Flying rules"
 last_checked: 2026-12-05
+photo: /assets/photos/power-bank.jpg
+photo_alt: "Black Mozer power bank with a round charging attachment on top"
+photo_caption: "The power bank that travels with me — always in the cabin bag, never in the hold."
 description: "Power bank rules for flights in 2026: watt-hour limits, the two-bank limit, carry-on only, and in-flight charging bans."
 short_answer: "Yes, but only in your carry-on. Under 100 Wh needs no approval, 100–160 Wh needs airline approval, above 160 Wh is not allowed. Since 2026 most airlines allow a maximum of two, and many ban using them during the flight."
 ---

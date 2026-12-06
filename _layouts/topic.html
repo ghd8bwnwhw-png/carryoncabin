@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign t = site.topics | where: "name", page.category | first %}
+<p class="crumbs"><a href="{{ '/answers/' | relative_url }}">Answers</a> › {{ page.category }}</p>
+<header class="topic-head">
+  <img src="{{ t.image | relative_url }}" alt="">
+  <div>
+    <h1>{{ page.category }}</h1>
+    <p>{{ t.blurb }}</p>
+  </div>
+</header>
+{% assign items = site.answers | where: "category", page.category | sort: "title" %}
+<ul class="cards grid-2">
+  {% for a in items %}{% include answer-card.html a=a %}{% endfor %}
+</ul>

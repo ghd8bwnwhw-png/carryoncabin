@@ -41,7 +41,7 @@ collections:
 category_images:
   "Flying rules": "/assets/photos/aircraft-window.jpg"
   "Bags & packing": "/assets/photos/packed-carry-on.jpg"
-  "Travel kit (EDC)": "/assets/img/travel-kit.svg"
+  "Travel kit (EDC)": "/assets/photos/edc-pouch-small-65w-charger.jpg"
   "Business class & lounges": "/assets/photos/lounge-bar.jpg"
 defaults:
   - scope: { path: "", type: "answers" }
@@ -50,3 +50,32 @@ defaults:
     values: { layout: "review" }
   - scope: { path: "" }
     values: { layout: "default" }
+
+# Home page and topic pages
+topics:
+  - name: "Flying rules"
+    slug: "flying-rules"
+    image: "/assets/photos/aircraft-window.jpg"
+    blurb: "Batteries, liquids, baggage limits and the rules at security."
+  - name: "Bags & packing"
+    slug: "bags-and-packing"
+    image: "/assets/photos/packed-carry-on.jpg"
+    blurb: "Choosing the right bag and packing light for any trip."
+  - name: "Travel kit (EDC)"
+    slug: "travel-kit"
+    image: "/assets/photos/edc-pouch-small-65w-charger.jpg"
+    blurb: "Chargers, cables, pouches and the small things that save a trip."
+  - name: "Business class & lounges"
+    slug: "business-class-and-lounges"
+    image: "/assets/photos/lounge-bar.jpg"
+    blurb: "When to pay for comfort, upgrades, seats and lounge access."
+home_featured:
+  - url: "/liquids-hand-luggage-2026/"
+    image: "/assets/photos/toiletry-bag-liquids.jpg"
+  - url: "/power-bank-on-plane/"
+    image: "/assets/photos/power-bank.jpg"
+  - url: "/cabin-baggage-allowance/"
+    image: "/assets/photos/backpack-on-tumi-roller.jpg"
+    title: "Cabin baggage allowance for 20 airlines"
+    text: "Size and weight limits, checked monthly — plus a tool to see where your bag fits."
+

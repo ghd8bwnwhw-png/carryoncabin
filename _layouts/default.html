@@ -9,10 +9,10 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
+    <div class="wrap wide">
       <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">✈</span> CarryOn <span class="brand-light">Cabin</span></a>
       <nav>
-        <a href="{{ '/' | relative_url }}">Answers</a>
+        <a href="{{ '/answers/' | relative_url }}">Answers</a>
         <a href="{{ '/utilities/' | relative_url }}">Utilities</a>
         <a href="{{ '/reviews/' | relative_url }}">Reviews</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
@@ -20,12 +20,12 @@
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap{% if page.wide %} wide{% endif %}">
     {{ content }}
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wrap wide">
       <p>© {{ site.time | date: "%Y" }} {{ site.title }}. Rules change — always check with your airline before you fly.</p>
       <p>
         <a href="{{ '/about/' | relative_url }}">About</a> ·
