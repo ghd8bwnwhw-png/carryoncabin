@@ -1,0 +1,19 @@
+---
+layout: default
+title: "All answers"
+permalink: /answers/
+wide: true
+description: "Every CarryOn Cabin answer, grouped by topic."
+---
+<h1>All answers</h1>
+{% for t in site.topics %}
+{% assign items = site.answers | where: "category", t.name | sort: "title" %}
+{% if items.size > 0 %}
+<section class="topic">
+  <h2><a href="{{ '/topics/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a> <span class="count">{{ items.size }}</span></h2>
+  <ul class="cards grid-2">
+    {% for a in items %}{% include answer-card.html a=a %}{% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endfor %}

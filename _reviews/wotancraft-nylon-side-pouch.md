@@ -4,6 +4,9 @@ product: "Wotancraft Nylon Side Pouch"
 category: "Pouches & organisers"
 published: false          # change to true when the review is finished
 last_checked: 2026-12-05
+photo: /assets/photos/edc-pouch-small-65w-charger.jpg
+photo_alt: "Small olive Wotancraft pouch with a 65 W charger and two cables"
+photo_caption: "The small pouch and what lives in it."
 rating:                   # your score out of 5, e.g. 4.5 — or leave empty
 verdict: "✍️ One or two sentences: would you buy it again, and for whom?"
 best_for: "✍️ Who should buy it, e.g. business travellers who…"

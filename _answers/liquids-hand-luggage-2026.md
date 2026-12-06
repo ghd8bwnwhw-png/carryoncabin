@@ -2,6 +2,9 @@
 title: "Liquids in hand luggage in 2026: is the 100 ml rule gone?"
 category: "Flying rules"
 last_checked: 2026-12-06
+photo: /assets/photos/toiletry-bag-liquids.jpg
+photo_alt: "Frosted transparent zip toiletry bag with small bottles inside"
+photo_caption: "Still packed for the 100 ml rule — a clear bag that goes straight into the security tray."
 description: "The 100 ml liquids rule in 2026: which airports now allow up to 2 litres, why the return flight still matters, and the US 3-1-1 rule."
 short_answer: "Not everywhere. Airports with new CT scanners (Heathrow, Gatwick, Zurich, some lanes at Frankfurt and Munich) now allow containers up to 2 litres. Most other airports — and all US airports — still apply 100 ml per container in a 1-litre bag. Your strictest airport on the whole trip decides what you can pack."
 ---

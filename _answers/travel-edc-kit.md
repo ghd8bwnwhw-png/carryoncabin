@@ -2,6 +2,9 @@
 title: "What should be in a travel EDC kit?"
 category: "Travel kit (EDC)"
 last_checked: 2026-12-05
+photo: /assets/photos/edc-pouch-small-65w-charger.jpg
+photo_alt: "Olive canvas pouch next to a 65 W travel charger and two coiled USB-C cables"
+photo_caption: "The small pouch: one 65 W charger with adapters, two cables — enough for lounge and plane."
 description: "A practical travel everyday-carry (EDC) kit checklist: power, documents, health, comfort and fixes — all in one pouch that passes security."
 short_answer: "One small pouch that solves the five problems that ruin travel days: dead batteries, lost documents, minor health issues, discomfort on board, and small breakages. Keep it security-friendly: no blades, liquids under 100 ml."
 ---

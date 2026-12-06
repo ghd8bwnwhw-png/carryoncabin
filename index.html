@@ -1,51 +1,125 @@
 ---
 layout: default
 title: "Straight answers for smarter travel"
+wide: true
 ---
-<section class="hero hero-split">
-  <div>
+<section class="home-hero">
+  <img class="home-hero-img" src="{{ '/assets/photos/wing-over-alps.jpg' | relative_url }}" alt="Aircraft wing and engine above clouds and green valleys, seen from a window seat">
+  <div class="home-hero-text">
     <h1>Straight answers for smarter travel</h1>
-    <p>{{ site.description }}</p>
+    <p>Carry-on rules, travel kit, bags, business class and lounges — checked against official sources and tested on real trips.</p>
+    <div class="search" role="search">
+      <label for="q" class="sr-only">Search the answers</label>
+      <input id="q" type="search" placeholder="What do you want to know? e.g. power bank, liquids, upgrade" autocomplete="off">
+      <ul id="results" class="search-results" hidden></ul>
+    </div>
   </div>
-  <figure class="hero-photo">
-    <img class="hero-img" src="{{ '/assets/photos/wing-over-alps.jpg' | relative_url }}" alt="Aircraft wing and engine above clouds and green valleys, seen from a window seat">
-    <figcaption>Somewhere over the Alps, from a window seat.</figcaption>
-  </figure>
 </section>
 
-{% assign groups = site.answers | group_by: "category" | sort: "name" %}
-{% for g in groups %}
-<section class="topic">
-  {% assign illo = site.category_images[g.name] %}
-  {% if illo %}<img class="topic-img" src="{{ illo | relative_url }}" alt="">{% endif %}
-  <h2>{{ g.name }}</h2>
-  <ul class="cards">
-    {% assign items = g.items | sort: "title" %}
-    {% for a in items %}
-    <li><a href="{{ a.url | relative_url }}">
-      <div class="q">{{ a.title }}</div>
-      <div class="s">{{ a.short_answer | truncate: 140 }}</div>
-    </a></li>
+<section class="home-section">
+  <h2 class="section-title">Most useful right now</h2>
+  <div class="featured">
+    {% for f in site.home_featured %}
+      {% assign a = site.answers | where: "url", f.url | first %}
+      <a class="feature-card" href="{{ f.url | relative_url }}">
+        <img src="{{ f.image | relative_url }}" alt="" loading="lazy">
+        <div class="feature-body">
+          {% if a %}<span class="card-cat">{{ a.category }}</span>{% else %}<span class="card-cat">Travel tool</span>{% endif %}
+          <h3>{% if f.title %}{{ f.title }}{% else %}{{ a.title }}{% endif %}</h3>
+          <p>{% if f.text %}{{ f.text }}{% else %}{{ a.short_answer | truncate: 130 }}{% endif %}</p>
+        </div>
+      </a>
     {% endfor %}
-  </ul>
-</section>
-{% endfor %}
-
-<section class="topic">
-  <h2>Utilities</h2>
-  <ul class="cards">
-    <li><a href="{{ '/cabin-baggage-allowance/' | relative_url }}"><div class="q">Cabin baggage allowance by airline</div><div class="s">20 airlines, checked monthly — and see where your bag fits.</div></a></li>
-    <li><a href="{{ '/currency-converter/' | relative_url }}"><div class="q">Currency converter</div><div class="s">Reference rates and how to avoid bad exchange rates abroad.</div></a></li>
-    <li><a href="{{ '/unit-converter/' | relative_url }}"><div class="q">Unit converter</div><div class="s">cm, kg, ml, °C and km to imperial — and back.</div></a></li>
-  </ul>
+  </div>
 </section>
 
-<section class="topic reviews-teaser">
-  <a href="{{ '/reviews/' | relative_url }}">
-    <img src="{{ '/assets/img/gear-reviews.svg' | relative_url }}" alt="">
+<section class="home-section">
+  <h2 class="section-title">Browse by topic</h2>
+  <div class="topic-tiles">
+    {% for t in site.topics %}
+      {% assign n = site.answers | where: "category", t.name | size %}
+      <a class="topic-tile" href="{{ '/topics/' | append: t.slug | append: '/' | relative_url }}">
+        <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
+        <div class="topic-tile-text">
+          <h3>{{ t.name }}</h3>
+          <span>{{ n }} answer{% if n != 1 %}s{% endif %}</span>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="tools-band">
+  <div class="tools-head">
+    <h2>Travel tools</h2>
+    <a href="{{ '/utilities/' | relative_url }}">All tools →</a>
+  </div>
+  <div class="tools">
+    <a class="tool" href="{{ '/cabin-baggage-allowance/' | relative_url }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="2"/><path d="M9 7V4h6v3M9 20v1M15 20v1"/></svg>
+      <div><strong>Cabin baggage allowance</strong><span>20 airlines · will my bag fit?</span></div>
+    </a>
+    <a class="tool" href="{{ '/currency-converter/' | relative_url }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4.6 0 1.3-1.3 2.2-3 2.2-1.4 0-2.6-.6-3.1-1.6M12 6v2M12 16v2"/></svg>
+      <div><strong>Currency converter</strong><span>Reference rates, no hidden margin</span></div>
+    </a>
+    <a class="tool" href="{{ '/unit-converter/' | relative_url }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v2"/></svg>
+      <div><strong>Unit converter</strong><span>cm, kg, ml, °C ⇄ inches, lb, oz, °F</span></div>
+    </a>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="section-head">
+    <h2 class="section-title">Latest answers</h2>
+    <a href="{{ '/answers/' | relative_url }}">All answers →</a>
+  </div>
+  {% assign latest = site.answers | sort: "last_checked" | reverse %}
+  <ul class="cards grid-3">
+    {% for a in latest limit: 6 %}{% include answer-card.html a=a %}{% endfor %}
+  </ul>
+</section>
+
+<section class="home-split">
+  <a class="split-card" href="{{ '/reviews/' | relative_url }}">
+    <img src="{{ '/assets/photos/filson-journeyman-backpack.jpg' | relative_url }}" alt="" loading="lazy">
     <div>
       <h2>Gear reviews</h2>
-      <p>Backpacks, rollers, pouches and packing cubes — tested on real trips. See the reviews →</p>
+      <p>Backpacks, rollers, pouches and packing cubes — used for years, not unboxed for a photo.</p>
+      <span class="more">See the reviews →</span>
+    </div>
+  </a>
+  <a class="split-card" href="{{ '/about/' | relative_url }}">
+    <img src="{{ '/assets/photos/lounge-coffee-table.jpg' | relative_url }}" alt="" loading="lazy">
+    <div>
+      <h2>Who is behind it</h2>
+      <p>Started by a frequent business traveller who flies two to three times a month — carry-on only.</p>
+      <span class="more">About CarryOn Cabin →</span>
     </div>
   </a>
 </section>
+
+<script>
+(function () {
+  var idx = [{% for a in site.answers %}{"t": {{ a.title | jsonify }}, "u": {{ a.url | relative_url | jsonify }}, "c": {{ a.category | jsonify }}, "s": {{ a.short_answer | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %},
+    {"t": "Cabin baggage allowance by airline", "u": {{ '/cabin-baggage-allowance/' | relative_url | jsonify }}, "c": "Travel tool", "s": "size weight carry-on hand luggage limits airlines"},
+    {"t": "Currency converter", "u": {{ '/currency-converter/' | relative_url | jsonify }}, "c": "Travel tool", "s": "exchange rate money"},
+    {"t": "Unit converter", "u": {{ '/unit-converter/' | relative_url | jsonify }}, "c": "Travel tool", "s": "cm inches kg pounds ml ounces celsius fahrenheit km miles"}];
+  var q = document.getElementById('q'), out = document.getElementById('results');
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  q.addEventListener('input', function () {
+    var words = q.value.toLowerCase().split(/\s+/).filter(function (w) { return w.length > 1; });
+    if (!words.length) { out.hidden = true; out.innerHTML = ''; return; }
+    var hits = idx.map(function (it) {
+      var title = it.t.toLowerCase(), all = (it.t + ' ' + it.c + ' ' + it.s).toLowerCase(), score = 0;
+      words.forEach(function (w) { if (title.indexOf(w) > -1) score += 3; else if (all.indexOf(w) > -1) score += 1; else score -= 5; });
+      return { it: it, score: score };
+    }).filter(function (h) { return h.score > 0; }).sort(function (a, b) { return b.score - a.score; }).slice(0, 6);
+    out.innerHTML = hits.length ? hits.map(function (h) {
+      return '<li><a href="' + h.it.u + '"><strong>' + esc(h.it.t) + '</strong><span>' + esc(h.it.c) + '</span></a></li>';
+    }).join('') : '<li class="none">No answer yet — <a href="{{ '/contact/' | relative_url }}">suggest this question</a>.</li>';
+    out.hidden = false;
+  });
+})();
+</script>
