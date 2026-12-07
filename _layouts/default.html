@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+  <link rel="icon" href="{{ '/assets/icons/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/icons/icon-192.png' | relative_url }}" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="{{ '/assets/icons/apple-touch-icon.png' | relative_url }}">
   {% unless page.image %}{% assign og = page.photo %}{% unless og %}{% if page.category %}{% assign og = site.category_images[page.category] %}{% endif %}{% endunless %}{% unless og %}{% assign og = site.og_default %}{% endunless %}{% unless og contains '.svg' %}
   <meta property="og:image" content="{{ og | absolute_url }}">
   <meta name="twitter:image" content="{{ og | absolute_url }}">{% endunless %}{% endunless %}
