@@ -8,7 +8,7 @@ last_checked: 2026-12-06
 rating: 4.5
 verdict: "A slim, bombproof heritage backpack that looks as right in the office as on a trail — and goes under almost any seat. I would buy it again without hesitation; just bring your own pouches, because inside it's one big open space."
 best_for: "Commuters and business travellers who want a weather-resistant, repairable bag for both the office and the weekend — and who like packing with their own pouches."
-how_used: "My personal item on most flights since 2020 — it goes under the seat in front of me."
+how_used: "My personal item on most flights for a couple of years — it goes under the seat in front of me."
 pros:
   - "Bulletproof heritage build: oil-finish Tin Cloth, Rugged Twill and Bridle Leather that gain character with age and can be re-waxed"
   - "Slim profile (about 44.5 × 32 × 13 cm, 23 litres): swallows a full workday, yet looks almost empty when lightly packed"
@@ -21,7 +21,7 @@ photo_alt: "Otter Green waxed-canvas Filson Journeyman backpack with a red leath
 ---
 ## How I use it — the founder's notes
 
-I've carried my Journeyman since 2020. It's a Made-in-USA model from January 2020 in Otter Green — the same colour I'd pick for my next 48-Hour duffle — and it's my personal item on most flights, under the seat in front of me.
+I've carried my Journeyman for a couple of years. It's a Made-in-USA model from January 2020 in Otter Green — the same colour I'd pick for my next 48-Hour duffle — and it's my personal item on most flights, under the seat in front of me.
 
 ## What it's like on the road
 
