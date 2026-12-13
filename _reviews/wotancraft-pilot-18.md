@@ -6,8 +6,8 @@ category: "Backpacks"
 published: true
 last_checked: 2026-12-06
 photo: /assets/photos/wotancraft-pilot-18-front.jpg
-photo_alt: "Black Wotancraft Pilot 18L camera backpack with roll-top flap, orange zip pulls and two front MOLLE pouches"
-photo_caption: "The Pilot 18L: roll-top, side camera doors and modular front pouches."
+photo_alt: "Black Wotancraft Pilot 18L camera backpack with fold-over lid, orange zip pulls and two front MOLLE pouches"
+photo_caption: "The Pilot 18L: fold-over lid, side camera doors and modular front pouches."
 rating: 5
 verdict: "Rugged, extremely well made and genuinely modular. I would buy it again blindfolded — it only needed one small fix to the internal divider."
 best_for: "Smart, style-conscious travellers who carry a camera and want one bag for gear, chargers and the day's essentials."
@@ -55,7 +55,7 @@ The lower half is the camera section, reached from both sides. My set-up: the **
 
 Beyond the camera section, the Pilot 18 is full of well-placed pockets — and every zip on them is YKK.
 
-**Side doors.** Each camera door has a small mesh pocket on the inside. On the outside of each door there's a stretch pocket: mine takes a 33 cl bottle easily, and Wotancraft says it fits up to 500 ml or a small tripod.
+**Side doors.** Each camera door has a small mesh pocket on the inside. Outside, there's a stretch pocket on each side for a bottle or a tripod: mine takes a 33 cl bottle easily, and Wotancraft says it fits up to 500 ml or a small tripod.
 
 <div class="photo-pair">
   <figure><img src="{{ '/assets/photos/wotancraft-pilot-18-side-door-mesh.jpg' | relative_url }}" alt="Mesh pocket on the inside of the Pilot 18 side door, next to the camera section" loading="lazy"><figcaption>Mesh pocket inside the side door.</figcaption></figure>
@@ -69,9 +69,9 @@ Beyond the camera section, the Pilot 18 is full of well-placed pockets — and e
   <figure><img src="{{ '/assets/photos/wotancraft-pilot-18-front-pocket-mesh.jpg' | relative_url }}" alt="Zipped olive mesh pocket inside the front pocket of the Pilot 18" loading="lazy"><figcaption>The zipped mesh pocket inside it.</figcaption></figure>
 </div>
 
-**Under the lid.** A zipped pocket under the roll-top lid holds small, flat essentials.
+**The lid.** The lid simply folds over the top opening and closes with the Fidlock magnetic buckle. Pull the strap through the buckle and the whole closure cinches tighter. Underneath, a zipped pocket holds small, flat essentials.
 
-<figure class="lead-img"><img src="{{ '/assets/photos/wotancraft-pilot-18-lid-pocket.jpg' | relative_url }}" alt="Zipped pocket with a YKK pull on the underside of the Pilot 18 roll-top lid" loading="lazy"><figcaption>The zipped pocket under the lid, with a YKK pull.</figcaption></figure>
+<figure class="lead-img"><img src="{{ '/assets/photos/wotancraft-pilot-18-lid-pocket.jpg' | relative_url }}" alt="Zipped pocket with a YKK pull on the underside of the Pilot 18 fold-over lid" loading="lazy"><figcaption>The zipped pocket under the lid, with a YKK pull.</figcaption></figure>
 
 ## Modules: build it your way
 
