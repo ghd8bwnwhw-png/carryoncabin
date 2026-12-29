@@ -1,0 +1,78 @@
+---
+title: "Power bank calculator: mAh to Wh for flights"
+permalink: /power-bank-calculator/
+description: "Convert your power bank's mAh to watt-hours (Wh) and see whether it is within the 100 Wh limit for flying."
+---
+<article class="tool-page">
+  <p class="crumbs"><a href="{{ '/utilities/' | relative_url }}">Utilities</a> › Power bank calculator</p>
+  <h1>Can my power bank fly?</h1>
+  <p class="meta">mAh → Wh, checked against the 100 Wh limit</p>
+
+  <section class="converter" id="pb">
+    <div class="tabs">
+      <button type="button" data-mode="mah" class="on" aria-pressed="true">Label shows mAh</button>
+      <button type="button" data-mode="wh" aria-pressed="false">Label shows Wh</button>
+    </div>
+    <div class="fit-inputs" id="pb-mah">
+      <label>Capacity (mAh) <input id="pbm" type="number" inputmode="decimal" min="0" step="any" value="10000"></label>
+      <label>Battery voltage (V) <input id="pbv" type="number" inputmode="decimal" min="0" step="any" value="3.7"></label>
+    </div>
+    <div class="fit-inputs" id="pb-wh" hidden>
+      <label>Energy (Wh) <input id="pbw" type="number" inputmode="decimal" min="0" step="any" value="37"></label>
+    </div>
+    <p class="hint" id="pb-hint">Not sure about the voltage? Keep 3.7 V, the usual battery value. Don't use the 5 V, 9 V or 20 V USB output figure.</p>
+    <div aria-live="polite">
+      <p class="big-result" id="pbout"></p>
+      <div class="fit-result" id="pbverdict"></div>
+    </div>
+  </section>
+
+  {% include ad.html %}
+
+  <section class="body">
+    <h2>Common sizes at 3.7 V</h2>
+    <table>
+      <thead><tr><th>Label</th><th>Energy</th><th>Within 100 Wh?</th></tr></thead>
+      <tbody>
+        <tr><td>5,000 mAh</td><td>18.5 Wh</td><td>Yes</td></tr>
+        <tr><td>10,000 mAh</td><td>37 Wh</td><td>Yes</td></tr>
+        <tr><td>20,000 mAh</td><td>74 Wh</td><td>Yes</td></tr>
+        <tr><td>27,000 mAh</td><td>99.9 Wh</td><td>Yes, just</td></tr>
+        <tr><td>30,000 mAh</td><td>111 Wh</td><td>No</td></tr>
+      </tbody>
+    </table>
+    <h2>How it works</h2>
+    <p><strong>Wh = mAh × V ÷ 1000.</strong> Think of a water tank: mAh is how much water it holds, voltage is the pressure, and watt-hours are the total work it can do. Airlines limit the watt-hours.</p>
+    <p>If the label prints a Wh figure, use that one: it is what security staff will read. If there is no readable capacity on the device, leave it at home.</p>
+    <p>For the two-bank limit, in-flight use and China's 3C mark, see <a href="{{ '/power-bank-on-plane/' | relative_url }}">Can I take a power bank on a plane?</a></p>
+    <p class="sub">Source: IATA passenger guidance on lithium batteries, 31 March 2026. A guide only: your airline's rules always win.</p>
+  </section>
+</article>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  let mode = 'mah';
+  const box = (cls, head, text) => { $('pbverdict').innerHTML = `<div class="${cls}"><strong>${head}</strong><p>${text}</p></div>`; };
+  function calc() {
+    const m = Number($('pbm').value), v = Number($('pbv').value);
+    const raw = mode === 'mah' ? m * v / 1000 : Number($('pbw').value);
+    if (!(raw > 0)) { $('pbout').textContent = ''; box('fit-no', 'Enter the figures on your label', 'Both numbers must be above zero.'); return; }
+    const wh = Math.round(raw * 10) / 10;
+    $('pbout').textContent = `${new Intl.NumberFormat('en', { maximumFractionDigits: 1 }).format(wh)} Wh`;
+    if (mode === 'mah' && m < 500) box('fit-no', 'Check the unit', 'That is very small for a power bank. If the label says Ah, multiply by 1,000 to get mAh.');
+    else if (wh <= 100) box('fit-ok', 'Within the 100 Wh limit', 'Carry-on only, never in checked bags. Maximum two per person, and no recharging the bank on board. Some airlines are stricter.');
+    else if (wh <= 160) box('fit-paid', 'Over 100 Wh: plan to leave it at home', 'IATA guidance lists power banks this size as forbidden. Some airlines and regulators have allowed them with prior approval, so bring one only if your airline confirms in writing.');
+    else box('fit-heavy', 'Not allowed', 'Power banks over 160 Wh cannot travel in cabin or checked bags.');
+  }
+  document.querySelectorAll('#pb .tabs button').forEach(b => b.addEventListener('click', () => {
+    mode = b.dataset.mode;
+    document.querySelectorAll('#pb .tabs button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    $('pb-mah').hidden = $('pb-hint').hidden = mode !== 'mah';
+    $('pb-wh').hidden = mode !== 'wh';
+    calc();
+  }));
+  ['pbm', 'pbv', 'pbw'].forEach(id => $(id).addEventListener('input', calc));
+  calc();
+}
+</script>
