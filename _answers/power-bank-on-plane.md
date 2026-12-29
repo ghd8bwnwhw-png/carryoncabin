@@ -6,7 +6,7 @@ photo: /assets/photos/power-bank.jpg
 photo_alt: "Black Mozer power bank with its built-in Apple Watch charger popped up"
 photo_caption: "My Mozer power bank, with a built-in Apple Watch charger — one less cable in the pouch."
 description: "Power bank rules for flights in 2026: watt-hour limits, the two-bank limit, carry-on only, and in-flight charging bans."
-short_answer: "Yes, but only in your carry-on. Under 100 Wh needs no approval, 100–160 Wh needs airline approval, above 160 Wh is not allowed. Since 2026 most airlines allow a maximum of two, and many ban using them during the flight."
+short_answer: "Yes, but only in your carry-on. Stay at 100 Wh or less (about 27,000 mAh). IATA guidance now lists power banks over 100 Wh as forbidden, though some airlines have allowed up to 160 Wh with prior approval. Since 2026 most airlines allow a maximum of two, and many ban using them during the flight."
 ---
 
 Power banks are the single item most likely to be taken off you at security or the gate. The rules tightened in 2026 after a series of onboard battery fires, so advice older than a year is often wrong.
@@ -20,14 +20,15 @@ Power banks are the single item most likely to be taken off you at security or t
 
 | Capacity | Typical size | Allowed? |
 |---|---|---|
-| Under 100 Wh | up to ~26,000 mAh | Yes, no approval needed |
-| 100–160 Wh | ~27,000–43,000 mAh | Only with prior airline approval |
+| Up to 100 Wh | up to ~27,000 mAh | Yes, no approval needed |
+| Over 100, up to 160 Wh | ~27,000–43,000 mAh | Plan on no: forbidden in IATA guidance; only if your airline approves it in writing |
 | Over 160 Wh | larger "power stations" | No |
 
 ## How to work out the watt-hours
 
 If the label only shows mAh, use: **Wh = mAh × 3.7 ÷ 1000**.
 A 10,000 mAh bank ≈ 37 Wh; 20,000 mAh ≈ 74 Wh. Both are fine.
+Or use the [power bank calculator]({{ '/power-bank-calculator/' | relative_url }}).
 **No label at all?** Leave it at home — security may refuse a bank whose capacity it cannot read.
 
 ## Airline differences
