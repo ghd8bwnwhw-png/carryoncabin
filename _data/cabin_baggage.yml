@@ -7,7 +7,7 @@
 # `linear_cm` is used instead of dims when the airline only publishes a
 # sum of length + width + depth.
 # ------------------------------------------------------------------
-last_review: 2026-12-06
+last_review: 2027-01-01
 
 airlines:
 
@@ -20,7 +20,7 @@ airlines:
     business: "2 cabin bags × 8 kg + personal item"
     light_fares: "Economy Basic (short/medium-haul): personal item only. HON Circle, Senator and Star Alliance Gold may still bring a cabin bag."
     source: https://www.lufthansa.com/gb/en/carry-on-baggage
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: SWISS
     code: LX
@@ -31,7 +31,7 @@ airlines:
     business: "2 cabin bags × 8 kg + personal item"
     light_fares: "Economy Basic (short/medium-haul): personal item only; status exception as Lufthansa."
     source: https://www.swiss.com/gb/en/prepare/baggage/hand-baggage
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Austrian Airlines
     code: OS
@@ -42,7 +42,7 @@ airlines:
     business: "2 cabin bags × 8 kg + personal item"
     light_fares: "Economy Basic (short/medium-haul): personal item only; status exception as Lufthansa."
     source: https://www.austrian.com/at/en/handgepaeck
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Brussels Airlines
     code: SN
@@ -53,7 +53,7 @@ airlines:
     business: "2 cabin bags × 8 kg + personal item"
     light_fares: "Economy Basic (short/medium-haul): personal item only; status exception as Lufthansa."
     source: https://www.brusselsairlines.com/us/en/extra-services/baggage/carry-on-baggage
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: ITA Airways
     code: AZ
@@ -64,7 +64,7 @@ airlines:
     business: "2 cabin bags × 8 kg + personal item"
     light_fares: "Economy Basic: personal item only; a cabin bag can be bought up to 2 h before departure."
     source: https://www.ita-airways.com/gb/en/book-and-prepare/travel-information/baggage/carry-on-baggage
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Air France
     code: AF
@@ -76,7 +76,7 @@ airlines:
     light_fares: "Economy Basic: no cabin bag (personal item only); a hand-baggage option can be bought."
     note: "12 kg is the combined limit for cabin bag + personal item."
     source: https://wwws.airfrance.co.uk/information/bagages/bagage-cabine-soute
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: KLM
     code: KL
@@ -88,7 +88,7 @@ airlines:
     light_fares: "Economy Basic: no cabin bag (personal item only); a hand-baggage option can be bought."
     note: "12 kg is the combined limit for cabin bag + personal item."
     source: https://www.klm.com/information/baggage/hand-baggage-allowance
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: British Airways
     code: BA
@@ -99,7 +99,7 @@ airlines:
     business: "Same as economy: 1 cabin bag + 1 handbag, 23 kg each"
     light_fares: "Economy Basic still includes the cabin bag and handbag."
     source: https://www.britishairways.com/content/en/gb/information/baggage-essentials
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Iberia
     code: IB
@@ -110,7 +110,7 @@ airlines:
     business: "1 bag × 14 kg (short/medium-haul); 2 bags × 14 kg (long-haul or connecting to long-haul)"
     light_fares: "All fares include the 10 kg cabin bag."
     source: https://iberia.com/es/hand/luggage
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Turkish Airlines
     code: TK
@@ -121,7 +121,7 @@ airlines:
     business: "2 cabin bags × 8 kg (16 kg total) + personal item"
     note: "Personal item max 4 kg."
     source: https://www.turkishairlines.com/en-ch/any-questions/carry-on-baggage/
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: easyJet
     code: U2
@@ -132,7 +132,7 @@ airlines:
     business: "—"
     light_fares: "Free: small under-seat bag only (45 × 36 × 20 cm, 15 kg). The large cabin bag must be booked, or comes with Up Front/Extra Legroom seats, easyJet Plus or Inclusive Plus."
     source: https://www.easyjet.com/en/help/baggage/cabin-bags
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Ryanair
     code: FR
@@ -143,7 +143,7 @@ airlines:
     business: "—"
     light_fares: "Free: small personal bag only (40 × 30 × 20 cm). The 10 kg cabin bag needs 'Priority & 2 Cabin Bags'."
     source: https://help.ryanair.com/hc/en-gb/articles/12888036565521
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Wizz Air
     code: W6
@@ -154,7 +154,7 @@ airlines:
     business: "—"
     light_fares: "Free: carry-on bag under the seat (40 × 30 × 20 cm, 10 kg). The trolley bag needs WIZZ Priority."
     source: https://ssr-weu2.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Emirates
     code: EK
@@ -165,7 +165,7 @@ airlines:
     business: "2 pieces: briefcase (45 × 35 × 20 cm) + handbag or garment bag, 7 kg each"
     note: "Premium Economy: 1 bag × 10 kg."
     source: https://emirates.com/english/before-you-fly/baggage/cabin-baggage-rules
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Qatar Airways
     code: QR
@@ -175,7 +175,7 @@ airlines:
     personal_item: null
     business: "2 pieces, 15 kg total"
     source: https://www.qatarairways.com/en-gr/baggage/allowance.html
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Singapore Airlines
     code: SQ
@@ -186,7 +186,7 @@ airlines:
     business: "2 pieces × 7 kg (each max 115 cm L+W+D)"
     note: "One extra small item (e.g. handbag or laptop bag, max 40 × 30 × 10 cm) is allowed."
     source: https://www.singaporeair.com/en_UK/travel-info/baggage/cabin-baggage/
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: Cathay Pacific
     code: CX
@@ -219,7 +219,7 @@ airlines:
     business: "Same allowance as economy"
     note: "Personal item must fit under the seat (no fixed size). Weight limits apply when departing Beijing, Shanghai (10 kg) and Singapore (7 kg)."
     source: https://www.delta.com/us/en/baggage/carry-on-baggage
-    checked: 2026-12-06
+    checked: 2027-01-01
 
   - name: American Airlines
     code: AA
@@ -230,4 +230,4 @@ airlines:
     business: "Same allowance as economy"
     light_fares: "Basic Economy now includes 1 cabin bag + 1 personal item."
     source: https://www.aa.com/i18n/travel-info/baggage/carry-on-baggage.jsp
-    checked: 2026-12-06
+    checked: 2027-01-01
